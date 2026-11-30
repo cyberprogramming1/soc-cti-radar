@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 16:32 (+04)",
+  "updated_at": "2026-12-01 00:44 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -730,89 +730,119 @@
   "news": [
     {
       "source": "The Hacker News RSS",
-      "category": "darkweb_cti",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its ab",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
       "category": "global_cyber",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing,",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
-      "category": "darkweb_cti",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
-      "category": "global_cyber",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerabi",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "global_cyber",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration,",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "source": "BleepingComputer",
+      "source": "The Hacker News RSS",
       "category": "darkweb_cti",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
-      "countries": [
-        "United Kingdom"
-      ],
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly run",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "source": "BleepingComputer",
+      "source": "The Hacker News RSS",
       "category": "darkweb_cti",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized log",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [
         "Canada"
       ],
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "darkweb_cti",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into product",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "date": "Mon, 30 Nov 2026"
     },
     {
       "source": "BleepingComputer",
       "category": "darkweb_cti",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [
-        "Japan"
+        "Germany"
       ],
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "date": "Sun, 29 Nov 2026"
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility i",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "global_cyber",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [
+        "Canada"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "global_cyber",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "global_cyber",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "SecurityWeek",
+      "category": "darkweb_cti",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on Securi",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "date": "Mon, 30 Nov 2026"
     },
     {
       "source": "SecurityWeek",
@@ -825,57 +855,35 @@
       "date": "Mon, 30 Nov 2026"
     },
     {
-      "source": "SecurityWeek",
-      "category": "darkweb_cti",
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
-      "countries": [],
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "SecurityWeek",
+      "source": "Dark Reading",
       "category": "global_cyber",
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [
-        "United Kingdom"
-      ],
-      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "date": "Mon, 30 Nov 2026"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "global_cyber",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWee",
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "date": "Sun, 29 Nov 2026"
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "date": "Mon, 30 Nov 2026"
+    },
+    {
+      "source": "Dark Reading",
+      "category": "darkweb_cti",
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "date": "Mon, 30 Nov 2026"
     },
     {
       "source": "Dark Reading",
       "category": "global_cyber",
-      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [
         "India"
       ],
       "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-      "date": "Fri, 27 Nov 2026"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "global_cyber",
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [],
-      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
       "date": "Fri, 27 Nov 2026"
     },
     {
@@ -889,16 +897,6 @@
       ],
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
       "date": "Thu, 26 Nov 2026"
-    },
-    {
-      "source": "Dark Reading",
-      "category": "darkweb_cti",
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
-      "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "date": "Wed, 25 Nov 2026"
     },
     {
       "source": "CISA Advisories",
@@ -1233,7 +1231,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://attack.mitre.org/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "The Hacker News",
@@ -1243,7 +1241,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://thehackernews.com/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "LeakFA Leaks",
@@ -1253,7 +1251,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://leakfa.com/leaks",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "BF.st DB Index",
@@ -1263,87 +1261,87 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://bf.st/Announcement-Database-Index",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Ac",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVE",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVE",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 22 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 63.0 + 294 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom thege",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 26 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 74.0 + 236 LEAK VOL 100 k -75 KEV PULSE 16 -11 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom barra",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "X LeakFarsi",
       "category": "darkweb_cti",
-      "title": "X LeakFarsi — Source reachability note (HTTP Error 403: Forbidden).",
-      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Leakfa (@leakfarsi) / X",
+      "summary": "Leakfa (@leakfarsi) / X Leakfa (@leakfarsi) / X Log in Sign up Log in Sign up Leakfa 298 posts Leakfa @leakfarsi A simple way to know if you are on the list of major security breaches. It's Free and without Ads. Contact ",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://x.com/leakfarsi",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 9 + 2 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 7 + 5 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - OP7YIEK (Tor)",
@@ -1353,7 +1351,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "http://op7yiekgumt7po6mjgii4uewrwjydx5vhpa6y5gv7glftmw5srbwnaid.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "DarkForums",
@@ -1363,7 +1361,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://darkforums.as/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Patched.to Leaks",
@@ -1373,7 +1371,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://patched.to/Forum-other-leaks",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "TweetFeed",
@@ -1383,7 +1381,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://tweetfeed.live/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Ransomware.live",
@@ -1393,7 +1391,7 @@
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://www.ransomware.live/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Triage Sandbox",
@@ -1403,7 +1401,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://tria.ge/260305-d6x8rsc15x",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "JaffaCakes Analysis",
@@ -1413,7 +1411,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://jaffacakes118.dev/analysis/b8d179cca6fe61ae175cc8c2f4377d1c249c24a73dc616358267f02d23d61776",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "CERT.pl MWDB",
@@ -1425,7 +1423,7 @@
         "Poland"
       ],
       "url": "https://mwdb.cert.pl/file/dd7fca91c67710c4872e1c8fa62acbaedd94cd8bc673c4e3c9d5aa60e9902518",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "DailyDarkWeb",
@@ -1437,7 +1435,7 @@
         "United States"
       ],
       "url": "https://dailydarkweb.net/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Securelist",
@@ -1447,7 +1445,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://securelist.com/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Cyber Intelligence House",
@@ -1457,7 +1455,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "http://www.cyberintelligencehouse.com",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "VEEXH Medium",
@@ -1467,7 +1465,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://medium.com/@VEEXH",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "OH SHINT Blog (LinkedIn)",
@@ -1477,7 +1475,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/d9UvBrT5",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "OSINT Combine (LinkedIn)",
@@ -1487,7 +1485,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/ducHTp2X",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Bellingcat (LinkedIn)",
@@ -1497,7 +1495,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/dMTN2dNh",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Skopenow Blog (LinkedIn)",
@@ -1507,7 +1505,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/dfE3dc3q",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "ShadowDragon Blog (LinkedIn)",
@@ -1517,7 +1515,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/dajF3QcN",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Maltego Blog (LinkedIn)",
@@ -1527,7 +1525,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/dzV4bmn8",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Social Links Blog (LinkedIn)",
@@ -1537,7 +1535,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://lnkd.in/dkhvmhRX",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Blackdot Solutions (LinkedIn)",
@@ -1547,7 +1545,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://lnkd.in/d8MYqXZB",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Offensive OSINT (LinkedIn)",
@@ -1557,7 +1555,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/dF3Fkbyc",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "OSINT Industries (LinkedIn)",
@@ -1567,27 +1565,27 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://lnkd.in/eCrSKUmK",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Reza Abasi LinkedIn",
       "category": "global_cyber",
-      "title": "Reza Abasi LinkedIn — Source reachability note (HTTP Error 429: Too Many Requests).",
-      "summary": "Source reachability note (HTTP Error 429: Too Many Requests).",
+      "title": "Reza Abasi LinkedIn — Source reachability note (HTTP Error 999: <none>).",
+      "summary": "Source reachability note (HTTP Error 999: <none>).",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://www.linkedin.com/in/reza-abasi/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Blackbones.net",
       "category": "darkweb_cti",
-      "title": "Blackbones.net — Source reachability note (The read operation timed out).",
-      "summary": "Source reachability note (The read operation timed out).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "BlackBones Carding Forum",
+      "summary": "BlackBones Carding Forum Forums New posts What's new New posts Latest activity Forum rules Upgrades Commercials SNN 24/7 LOOKUP SSN/DL 4$ Log in Register What's new New posts What's new New posts Latest activity Menu Log",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://blackbones.net/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "DarknetList",
@@ -1597,7 +1595,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darknetlist.info/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Dead-Frog",
@@ -1607,7 +1605,7 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://www.dead-frog.com/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Tenebris (Tor)",
@@ -1617,17 +1615,17 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://tenebrispoyfrcup4k24lciwrh4gc5735hmld4dweq7his7zh423opqd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Dread #1 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #1 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port nginx",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Dread #2 (Tor)",
@@ -1637,7 +1635,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytognbh7m5nlmqsogzzlxjy75iuxkulewbhxcorupbqahact2yd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "FlakkaOnline",
@@ -1647,7 +1645,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://flakkaonline.com/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Blackbones.cc",
@@ -1657,7 +1655,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://blackbones.cc/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Darknet Forums (Tor)",
@@ -1667,7 +1665,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darknet77vonbqeatfsnawm5jtnoci5z22mxay6cizmoucgmz52mwyad.onion/forums/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Hunters Ransomware (Tor)",
@@ -1677,7 +1675,7 @@
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://hunters55rdxciehoqzwv7vgyv6nt37tbwax2reroyzxhou7my5ejyid.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - LockBit (Tor)",
@@ -1689,7 +1687,7 @@
         "United States"
       ],
       "url": "http://lockbit3753ekiocyo5epmpy6klmejchjtzddoekjlnt6mu3qh4de2id.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - DWL Tor (Tor)",
@@ -1699,7 +1697,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://dwltorbltw3tdjskxn23j2mwz2f4q25j4ninl5bdvttiy4xb6cqzikid.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - OmegaLock (Tor)",
@@ -1709,7 +1707,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Hackread - Anonymous",
@@ -1719,7 +1717,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/anonymous/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Hackread - Leaks Affairs",
@@ -1729,7 +1727,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/leaks-affairs/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Reuters (Tor)",
@@ -1739,7 +1737,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://smb7p276iht3i2fj.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Forbes (Tor)",
@@ -1749,7 +1747,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://t5pv5o4t6jyjilp6.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Financial Times (Tor)",
@@ -1759,7 +1757,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://xdm7flvwt3uvsrrd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - The Guardian (Tor)",
@@ -1769,7 +1767,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.guardian2zotagl6tmjucg3lrhxdk4dw3lhbqnkvvkywawy3oqfoprid.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Tor News (Tor)",
@@ -1779,7 +1777,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://a4ygisnerpgtc5ayerl22pll6cls3oyj54qgpm7qrmb66xrxts6y3lyd.onion/index.html",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - BBC News (Tor)",
@@ -1789,7 +1787,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.bbcnewsv2vjtpsuy.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - New York Times (Tor)",
@@ -1799,17 +1797,17 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.nytimes3xbfgragh.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - ProPublica (Tor)",
       "category": "darkweb_cti",
-      "title": "ProPublica — Investigative Journalism and News in the Public Interest",
-      "summary": "8427 ProPublica — Investigative Journalism and News in the Public Interest Arrow Right Caret Close Skip to content f07f Investigative Journalism in the Public Interest Donate ProPublica Menu Search ProPublica Menu Menu S",
+      "title": "Onion - ProPublica (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://p53lf57qovyuvwsc6xnrppyply3vtqm7l6pcobkmyqsiofyeznfu5uqd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Deutsche Welle (Tor)",
@@ -1819,7 +1817,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://dwnewsvdyyiamwnp.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Radio Free Asia (Tor)",
@@ -1829,7 +1827,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://rfa62zl6z6owmtlf.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Bellingcat (Tor)",
@@ -1841,7 +1839,7 @@
         "Ukraine"
       ],
       "url": "http://bellcatmbguthn3age23lrbseln2lryzv3mt7whis7ktjw4qrestbzad.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - RFE/RL (Tor)",
@@ -1851,7 +1849,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Yahoo News (Tor)",
@@ -1861,7 +1859,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://yahoonewsnqkxo423g7vuwr2mvkwmc5t4df5x44dfdfvmyzqgcyt3had.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Al Jazeera (Tor)",
@@ -1871,17 +1869,17 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://jkta32w5gvk6pmqdfwj67psojot3l2iwoqbdvrvywi5bkudfeandq7id.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Bloomberg News (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Bloomberg News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Welcome | Bloomberg | SecureDrop",
+      "summary": "Welcome | Bloomberg | SecureDrop Your Tor Browser's Security Level is too low. Use the button in your browser’s toolbar to change it. How to change your security level Click the in the toolbar above Click Settings to ope",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ogdwaroarq4p6rnfn2hl4crvldyruyc2g24435qtxmd3twhevg7dsqid.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - CBC (Tor)",
@@ -1893,7 +1891,7 @@
         "Canada"
       ],
       "url": "http://gppg43zz5d2yfuom3yfmxnnokn3zj4mekt55onlng3zs653ty4fio6qd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - CNN (Tor)",
@@ -1903,7 +1901,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://qmifwf762qftydprw2adbg7hs2mkunac5xrz3cb5busaflji3rja5lid.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Forbidden Stories (Tor)",
@@ -1913,7 +1911,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://fg25fqpu2dnxp24xs3jlcley4hp2inshpzek44q3czkhq3zffoqk26id.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - HuffPost (Tor)",
@@ -1923,7 +1921,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ppw2pmtagxykinex6uubypsommtrcg6ytdh6bcr6agq2wxnrweao4cad.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Globe and Mail (Tor)",
@@ -1933,7 +1931,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "http://a4zum5ydurvljrohxqp2rjjal5kro4ge2q2qizuonf2jubkhcr627gad.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Washington Post (Tor)",
@@ -1943,7 +1941,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://vfnmxpa6fo4jdpyq3yneqhglluweax2uclvxkytfpmpkp5rsl75ir5qd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Whistleblower Aid (Tor)",
@@ -1953,7 +1951,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://kogbxf4ysay2qzozmg7ar45ijqmj2vxrwqa4upzqq2i7sqj7wv7wcdqd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Ransomwiki",
@@ -1963,7 +1961,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://darkfeed.io/ransomwiki/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Corporate Leaks (Tor)",
@@ -1973,7 +1971,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "http://hxt254aygrsziejn.onion.ws/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Conti News Clearnet",
@@ -1983,17 +1981,17 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://conti.news",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Conti (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://htcltkjqoitnez5slo7fvhiou5lbno5bwczu7il2hmfpkowwdpj3q2yd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Conti News (Tor)",
@@ -2003,7 +2001,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://continewsnv5otx5kaoje7krkto2qbu3gtqef22mnr7eaxw3y6ncz3ad.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Hive Leaks (Tor)",
@@ -2013,7 +2011,7 @@
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "http://hiveleakdbtnp76ulyhi52eag6c6tyc3xw7ez7iqy6wc34gd2nekazyd.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - LockBit 2.0 (Tor)",
@@ -2023,7 +2021,7 @@
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://lockbitapt6vx57t3eeqjofwgcglmutr3a35nygvokja5uuccip4ykyd.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Cuba Ransomware (Tor)",
@@ -2033,7 +2031,7 @@
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - REvil (Tor)",
@@ -2043,7 +2041,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://dnpscnbaix6nkwvystl3yxglz7nteicqrou3t75tpcc5532cztc46qyd.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Vice Society (Tor)",
@@ -2053,7 +2051,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://vsociethok6sbprvevl4dlwbqrzyhxcxaqpvcqt5belwvsuxaxsutyad.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - AvosLocker (Tor)",
@@ -2063,7 +2061,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://avosqxh72b5ia23dl5fgwcpndkctuzqvh2iefk5imp3pi5gfhel5klad.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - BlackMatter (Tor)",
@@ -2073,7 +2071,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://blackmax7su6mbwtcyo3xwtpfxpm356jjqrs34y4crcytpw7mifuedyd.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - BABUK (Tor)",
@@ -2083,7 +2081,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://nq4zyac4ukl4tykmidbzgdlvaboqeqsemkp4t35bzvjeve6zm2lqcjid.onion.ly/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - DoppelPaymer (Tor)",
@@ -2093,7 +2091,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://hpoo4dosa3x4ognfxpqcrjwnsigvslm7kv6hvmhh2yqczaxy3j6qnwad.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Maze News",
@@ -2103,7 +2101,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://mazenews.top",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - AKO Ransomware (Tor)",
@@ -2113,7 +2111,7 @@
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://37rckgo66iydpvgpwve7b2el5q2zhjw4tv4lmyewufnpx4lhkekxkoqd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Nefilim (Tor)",
@@ -2123,7 +2121,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://hxt254aygrsziejn.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - RagnarLocker (Tor)",
@@ -2133,7 +2131,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://p6o7m73ujalhgkiv.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Clop (Tor)",
@@ -2143,7 +2141,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ekbgzchl6x2ias37.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Netwalker (Tor)",
@@ -2153,7 +2151,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://rnfdsgm6wb6j6su5txkekw4u4y47kp2eatvu7d6xhyn5cs4lt4pdrqqd.onion/blog",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Sekhmet Leaks",
@@ -2163,7 +2161,7 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://sekhmetleaks.top/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Pysa (Tor)",
@@ -2173,7 +2171,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://wqmfzni2nvbbpk25.onion/partners.html",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Suncrypt (Tor)",
@@ -2183,7 +2181,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://nbzzb6sa6xuura2z.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "DarkSide Clearnet",
@@ -2193,7 +2191,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darksidedxcftmqa.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - not Evil (Tor)",
@@ -2203,7 +2201,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://hss3uro2hsxfogfq.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Visitor (Tor)",
@@ -2213,7 +2211,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://visitorfi5kl7q7i.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Dark Search Engine (Tor)",
@@ -2223,7 +2221,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://7pwy57iklvt6lyhe.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Dark Web Links (Tor)",
@@ -2233,7 +2231,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://bznjtqphs2lp4xdd.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - SearX (Tor)",
@@ -2243,7 +2241,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://searchb5a7tmimez.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Candle (Tor)",
@@ -2253,7 +2251,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://gjobqjj7wyczbqie.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - TorSearch (Tor)",
@@ -2263,7 +2261,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://kbhpodhnfxl3clb4.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Caronte (Tor)",
@@ -2273,7 +2271,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://carontevaha5x626.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - House Of Lions Forums (Tor)",
@@ -2283,7 +2281,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://lionhouse6yaacev.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Acropolis Forum (Tor)",
@@ -2293,7 +2291,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://acropolhwczbgbkh.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - The Stock Insiders (Tor)",
@@ -2303,7 +2301,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://b34xhb2kjf3nbuyk.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Hidden Answers (Tor)",
@@ -2313,7 +2311,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://answerstedhctbek.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - The Intel Exchange (Tor)",
@@ -2323,7 +2321,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://rrcc5uuudhh4oz3c.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Flashlight Forum (Tor)",
@@ -2333,7 +2331,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://kxojy6ygju4h6lwn.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Anonymous BBS (Tor)",
@@ -2343,7 +2341,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://qm3monarchzifkwa.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - InserTor Pastebin (Tor)",
@@ -2353,7 +2351,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://54ogum7gwxhtgiya.onion/insertor/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Simple Pastebin (Tor)",
@@ -2363,7 +2361,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://stu32b4sndw3cptm.onion",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "DeepWebLinks",
@@ -2373,7 +2371,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://deepweblinks.net/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - BBC News Global (Tor)",
@@ -2383,7 +2381,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.bbcnewsd73hkzno2ini43t4gblxvycyac5aw4gnv7t2rccijh7745uqd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - BBC Azeri (Tor)",
@@ -2393,7 +2391,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.bbcweb3hytmzhn5d532owbu6oqadra5z3ar726vq5kgwwn6aucdccrad.onion/azeri",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - VOA News (Tor)",
@@ -2403,7 +2401,7 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.voanews5aitmne6gs2btokcacixclgfl43cv27sirgbauyyjylwpdtqd.onion/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Riseup Security (Tor)",
@@ -2415,7 +2413,7 @@
         "United States"
       ],
       "url": "http://vww6ybal4bd7szmgncyruucpgfkqahzddi37ktceo3ah7ngmcopnpyyd.onion/en/security/network-security/tor#riseups-tor-onion-services",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "source": "Onion - Alec Muffett Blog (Tor)",
@@ -2425,10 +2423,30 @@
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://amuffettdexn6r5s4lt45b6mlrgmsmo56szaaighyjurp4ccuj63zkad.onion/blog",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     }
   ],
   "cves": [
+    {
+      "cveID": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "dateAdded": "2026-11-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
+    },
+    {
+      "cveID": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "dateAdded": "2026-11-30",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
+    },
     {
       "cveID": "CVE-2026-120705",
       "vendor": "OSGeo",
@@ -2558,26 +2576,6 @@
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
-    },
-    {
-      "cveID": "CVE-2026-132224",
-      "vendor": "Optimizely",
-      "product": "Web Experimentation",
-      "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "dateAdded": "2026-11-24",
-      "ransomware": "Unknown",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes."
-    },
-    {
-      "cveID": "CVE-2026-131914",
-      "vendor": "Idunno",
-      "product": "AntiCsrf",
-      "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-11-24",
-      "ransomware": "Unknown",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     }
   ],
   "iocs": [
@@ -2618,6 +2616,47 @@
           "pulses": 4,
           "score_add": 20,
           "result": "OTX: 4 threat pulses (+20)"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-125812",
+      "origin": "[BleepingComputer] Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
         },
         "shodan": {
           "score_add": 0,
@@ -2834,6 +2873,88 @@
       "type": "cve",
       "value": "CVE-2026-132165",
       "origin": "[CISA Advisories] CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-125160",
+      "origin": "[CISA KEV] TYPO3 TYPO3 CMS",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-61500",
+      "origin": "[CISA KEV] Rejetto HTTP File Server (HFS)",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3241,47 +3362,6 @@
       }
     },
     {
-      "type": "cve",
-      "value": "CVE-2026-132224",
-      "origin": "[CISA KEV] Optimizely Web Experimentation",
-      "level": "HIGH",
-      "score": 65,
-      "reasons": [
-        "CISA KEV (+55)"
-      ],
-      "source_results": [
-        "URLhaus: clean / not listed",
-        "VirusTotal: N/A for CVE",
-        "AbuseIPDB: IP only",
-        "OTX: N/A for CVE",
-        "Shodan: IP only",
-        "CISA KEV: Known exploited vulnerability (+55)"
-      ],
-      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
-      "checks": {
-        "urlhaus": {
-          "score_add": 0,
-          "result": "URLhaus: clean / not listed"
-        },
-        "virustotal": {
-          "score_add": 0,
-          "result": "VirusTotal: N/A for CVE"
-        },
-        "abuseipdb": {
-          "score_add": 0,
-          "result": "AbuseIPDB: IP only"
-        },
-        "otx": {
-          "score_add": 0,
-          "result": "OTX: N/A for CVE"
-        },
-        "shodan": {
-          "score_add": 0,
-          "result": "Shodan: IP only"
-        }
-      }
-    },
-    {
       "type": "domain",
       "value": "threads.net",
       "origin": "[Hatless1der] Threads.net Is Hiding Some OSINT Secrets You Definitely Need To Know",
@@ -3317,49 +3397,6 @@
           "pulses": 36,
           "score_add": 35,
           "result": "OTX: 36 threat pulses (+35)"
-        },
-        "shodan": {
-          "score_add": 0,
-          "result": "Shodan: IP only"
-        }
-      }
-    },
-    {
-      "type": "domain",
-      "value": "rubygems.org",
-      "origin": "[The Hacker News RSS] Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on th",
-      "level": "HIGH",
-      "score": 40,
-      "reasons": [
-        "OTX (+30)"
-      ],
-      "source_results": [
-        "URLhaus: clean / not listed",
-        "VirusTotal: 0 malicious, 0 suspicious (+0)",
-        "AbuseIPDB: IP only",
-        "OTX: 6 threat pulses (+30)",
-        "Shodan: IP only"
-      ],
-      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
-      "checks": {
-        "urlhaus": {
-          "score_add": 0,
-          "result": "URLhaus: clean / not listed"
-        },
-        "virustotal": {
-          "malicious": 0,
-          "suspicious": 0,
-          "score_add": 0,
-          "result": "VirusTotal: 0 malicious, 0 suspicious (+0)"
-        },
-        "abuseipdb": {
-          "score_add": 0,
-          "result": "AbuseIPDB: IP only"
-        },
-        "otx": {
-          "pulses": 6,
-          "score_add": 30,
-          "result": "OTX: 6 threat pulses (+30)"
         },
         "shodan": {
           "score_add": 0,
@@ -4288,11 +4325,16 @@
       "category": "finance",
       "level": "CRITICAL",
       "activity_score": 98,
-      "status_label": "Ransomware.live (5)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
+      "status_label": "Ransomware.live (6)",
+      "focus": "Live ransomware & extortion activity (latest: CA)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[CA] Porter Engigoneering (2026-11-30T09:16)",
+          "url": "https://www.ransomware.live/"
+        },
         {
           "source": "Ransomware.live API",
           "title": "[US] NeedThese (2026-11-30T00:56)",
@@ -4347,44 +4389,29 @@
       ]
     },
     {
-      "id": "rw_qilin",
-      "name": "qilin (APT / Ransomware Group)",
+      "id": "rw_akira",
+      "name": "akira (APT / Ransomware Group)",
       "category": "finance",
       "level": "CRITICAL",
-      "activity_score": 98,
-      "status_label": "Ransomware.live (6)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
+      "activity_score": 90,
+      "status_label": "Ransomware.live (3)",
+      "focus": "Live ransomware & extortion activity (latest: IT)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] High Rise Financial LLC (2026-11-29T19:21)",
+          "title": "[IT] Terme di Tabiano (2026-11-30T13:57)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[ES] Digital Software & Solutions (2026-11-29T19:21)",
+          "title": "[Global] Uovo Art (2026-11-30T13:56)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[US] Illinois Telephone (2026-11-29T16:52)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[AU] Legacy Group Holdings (2026-11-29T13:16)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] WRLD Capital Holdings Inc. (2026-11-29T13:15)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CA] Decor-rest Furniture (2026-11-28T16:07)",
+          "title": "[Global] Slifko & Associates (2026-11-30T13:56)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4408,22 +4435,28 @@
           "url": "https://attack.mitre.org/techniques/T1059/001/"
         },
         {
-          "id": "T1078.004",
-          "name": "Cloud Accounts",
-          "tactic": "Stealth, Persistence, Privilege Escalation, Initial Access",
-          "url": "https://attack.mitre.org/techniques/T1078/004/"
-        },
-        {
           "id": "T1486",
           "name": "Data Encrypted for Impact",
           "tactic": "Impact",
           "url": "https://attack.mitre.org/techniques/T1486/"
         },
         {
-          "id": "T1567",
-          "name": "Exfiltration Over Web Service",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1567/"
+          "id": "T1539",
+          "name": "Steal Web Session Cookie",
+          "tactic": "Credential Access",
+          "url": "https://attack.mitre.org/techniques/T1539/"
+        },
+        {
+          "id": "T1550.004",
+          "name": "Web Session Cookie",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1550/004/"
+        },
+        {
+          "id": "T1555.003",
+          "name": "Credentials from Web Browsers",
+          "tactic": "Credential Access",
+          "url": "https://attack.mitre.org/techniques/T1555/003/"
         }
       ]
     },
@@ -4432,12 +4465,17 @@
       "name": "rhysida (APT / Ransomware Group)",
       "category": "finance",
       "level": "CRITICAL",
-      "activity_score": 98,
-      "status_label": "Ransomware.live (6)",
+      "activity_score": 90,
+      "status_label": "Ransomware.live (3)",
       "focus": "Live ransomware & extortion activity (latest: US)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] The Marcus Bryant Law Firm APLC (2026-11-30T16:08)",
+          "url": "https://www.ransomware.live/"
+        },
         {
           "source": "Ransomware.live API",
           "title": "[US] Garcia Law, LLC (2026-11-29T13:19)",
@@ -4447,25 +4485,191 @@
           "source": "Ransomware.live API",
           "title": "[GB] GMG Group (2026-11-29T10:26)",
           "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
         },
         {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_lockbit5",
+      "name": "lockbit5 (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 84,
+      "status_label": "Ransomware.live (2)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
           "source": "Ransomware.live API",
-          "title": "[US] Gibson Hill, P.C. law firm (Houston, Texas) (2026-11-28T22:42)",
+          "title": "[US] directenergy.com (2026-11-30T13:15)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[Global] Chaparral Software (2026-11-28T16:08)",
+          "title": "[ES] grupodapsa.com (2026-11-30T13:16)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_qilin",
+      "name": "qilin (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 84,
+      "status_label": "Ransomware.live (2)",
+      "focus": "Live ransomware & extortion activity (latest: BR)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[BR] GIM Living Spaces (2026-11-30T16:05)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[MX] Servicios Integrales de Salud SiSalud (2026-11-28T13:44)",
+          "title": "[US] High Rise Financial LLC (2026-11-29T19:21)",
           "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
         },
         {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_barracuda",
+      "name": "Barracuda (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
           "source": "Ransomware.live API",
-          "title": "[ZA] Multotec (2026-11-28T08:41)",
+          "title": "[US] City of South Portland (2026-11-30T16:20)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_black_eris",
+      "name": "Black-Eris (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: SA)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[SA] dmf.med.sa (2026-11-30T15:20)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4500,9 +4704,9 @@
       "id": "rw_eclipse",
       "name": "Eclipse (APT / Ransomware Group)",
       "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 90,
-      "status_label": "Ransomware.live (3)",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
       "focus": "Live ransomware & extortion activity (latest: KW)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
@@ -4510,16 +4714,6 @@
         {
           "source": "Ransomware.live API",
           "title": "[KW] www.laalaalkuwait.com (2026-11-29T19:51)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[MX] cfm.com.mx (2026-11-29T16:21)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[GH] Ghana Civil Aviation Authority (2026-11-29T13:51)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4557,13 +4751,13 @@
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: ID)",
+      "focus": "Live ransomware & extortion activity (latest: KR)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[ID] Dirjen Imigrasi Hendarsam Marantoko membantah (2026-11-28T14:52)",
+          "title": "[KR] Tozin International Co., Ltd. Data Breach (2026-11-30T09:52)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4639,19 +4833,19 @@
       ]
     },
     {
-      "id": "rw_puppeteer",
-      "name": "Puppeteer (APT / Ransomware Group)",
+      "id": "rw_panzer",
+      "name": "Panzer (APT / Ransomware Group)",
       "category": "finance",
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: AR)",
+      "focus": "Live ransomware & extortion activity (latest: SG)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[AR] netprevencion.app (2026-11-28T16:54)",
+          "title": "[SG] ICO ASIAPCIFIC / ICO International Group (2026-11-30T11:00)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4727,19 +4921,19 @@
       ]
     },
     {
-      "id": "rw_payload",
-      "name": "payload (APT / Ransomware Group)",
+      "id": "rw_apt73",
+      "name": "apt73 (APT / Ransomware Group)",
       "category": "finance",
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: IT)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[IT] GAIA Group Srl (2026-11-28T12:27)",
+          "title": "[US] amerifreightsystems.com (2026-11-30T16:32)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4769,14 +4963,232 @@
           "url": "https://attack.mitre.org/techniques/T1486/"
         }
       ]
+    },
+    {
+      "id": "rw_aurora",
+      "name": "aurora (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: Global)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] The Atlas Group (2026-11-30T11:05)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "kalir_atlas_group",
+      "name": "Atlas Group (Threat Actor)",
+      "category": "espionage",
+      "level": "HIGH",
+      "activity_score": 75,
+      "status_label": "Kalir Pulse Actor (1)",
+      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
+      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
+      "scenario": "c2_lateral",
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1071.001",
+          "name": "Web Protocols",
+          "tactic": "Command And Control",
+          "url": "https://attack.mitre.org/techniques/T1071/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ],
+      "mentions": [
+        {
+          "source": "Kalir Pulse Actor",
+          "title": "Actor Files — underground actors · Pulse | Pulse",
+          "url": "https://pulse.kalir.io/en/actors"
+        }
+      ]
+    },
+    {
+      "id": "kalir_international_group",
+      "name": "International Group (Threat Actor)",
+      "category": "espionage",
+      "level": "HIGH",
+      "activity_score": 75,
+      "status_label": "Kalir Pulse Actor (1)",
+      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
+      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
+      "scenario": "c2_lateral",
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1071.001",
+          "name": "Web Protocols",
+          "tactic": "Command And Control",
+          "url": "https://attack.mitre.org/techniques/T1071/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ],
+      "mentions": [
+        {
+          "source": "Kalir Pulse Actor",
+          "title": "Actor Files — underground actors · Pulse | Pulse",
+          "url": "https://pulse.kalir.io/en/actors"
+        }
+      ]
     }
   ],
   "live_ransomware": [
+    {
+      "group": "apt73",
+      "victim": "amerifreightsystems.com",
+      "country": "US",
+      "date": "2026-11-30T16:32",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Barracuda",
+      "victim": "City of South Portland",
+      "country": "US",
+      "date": "2026-11-30T16:20",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "rhysida",
+      "victim": "The Marcus Bryant Law Firm APLC",
+      "country": "US",
+      "date": "2026-11-30T16:08",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "lockbit5",
+      "victim": "directenergy.com",
+      "country": "US",
+      "date": "2026-11-30T13:15",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "lockbit5",
+      "victim": "grupodapsa.com",
+      "country": "ES",
+      "date": "2026-11-30T13:16",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Panzer",
+      "victim": "ICO ASIAPCIFIC / ICO International Group",
+      "country": "SG",
+      "date": "2026-11-30T11:00",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "HYFLOCK",
+      "victim": "Tozin International Co., Ltd. Data Breach",
+      "country": "KR",
+      "date": "2026-11-30T09:52",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "incransom",
+      "victim": "Porter Engigoneering",
+      "country": "CA",
+      "date": "2026-11-30T09:16",
+      "source": "Ransomware.live API"
+    },
     {
       "group": "Inception",
       "victim": "Walmart, Inc.",
       "country": "US",
       "date": "2026-11-30T05:22",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "qilin",
+      "victim": "GIM Living Spaces",
+      "country": "BR",
+      "date": "2026-11-30T16:05",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Black-Eris",
+      "victim": "dmf.med.sa",
+      "country": "SA",
+      "date": "2026-11-30T15:20",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "akira",
+      "victim": "Terme di Tabiano",
+      "country": "IT",
+      "date": "2026-11-30T13:57",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "akira",
+      "victim": "Uovo Art",
+      "country": "Global",
+      "date": "2026-11-30T13:56",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "akira",
+      "victim": "Slifko & Associates",
+      "country": "Global",
+      "date": "2026-11-30T13:56",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "aurora",
+      "victim": "The Atlas Group",
+      "country": "Global",
+      "date": "2026-11-30T11:05",
       "source": "Ransomware.live API"
     },
     {
@@ -4850,104 +5262,6 @@
       "source": "Ransomware.live API"
     },
     {
-      "group": "qilin",
-      "victim": "Digital Software & Solutions",
-      "country": "ES",
-      "date": "2026-11-29T19:21",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "qilin",
-      "victim": "Illinois Telephone",
-      "country": "US",
-      "date": "2026-11-29T16:52",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Eclipse",
-      "victim": "cfm.com.mx",
-      "country": "MX",
-      "date": "2026-11-29T16:21",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Eclipse",
-      "victim": "Ghana Civil Aviation Authority",
-      "country": "GH",
-      "date": "2026-11-29T13:51",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "qilin",
-      "victim": "Legacy Group Holdings",
-      "country": "AU",
-      "date": "2026-11-29T13:16",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "qilin",
-      "victim": "WRLD Capital Holdings Inc.",
-      "country": "US",
-      "date": "2026-11-29T13:15",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "rhysida",
-      "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
-      "country": "US",
-      "date": "2026-11-28T22:42",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Puppeteer",
-      "victim": "netprevencion.app",
-      "country": "AR",
-      "date": "2026-11-28T16:54",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "rhysida",
-      "victim": "Chaparral Software",
-      "country": "Global",
-      "date": "2026-11-28T16:08",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "HYFLOCK",
-      "victim": "Dirjen Imigrasi Hendarsam Marantoko membantah",
-      "country": "ID",
-      "date": "2026-11-28T14:52",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "rhysida",
-      "victim": "Servicios Integrales de Salud SiSalud",
-      "country": "MX",
-      "date": "2026-11-28T13:44",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "payload",
-      "victim": "GAIA Group Srl",
-      "country": "IT",
-      "date": "2026-11-28T12:27",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "rhysida",
-      "victim": "Multotec",
-      "country": "ZA",
-      "date": "2026-11-28T08:41",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "qilin",
-      "victim": "Decor-rest Furniture",
-      "country": "CA",
-      "date": "2026-11-28T16:07",
-      "source": "Ransomware.live API"
-    },
-    {
       "group": "Krebs on Security",
       "victim": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "country": "Global",
@@ -4979,78 +5293,92 @@
       "group": "Kalir Pulse Brief",
       "victim": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse Brief"
     },
     {
       "group": "Kalir Pulse Actor",
       "victim": "Actor Files — underground actors · Pulse | Pulse",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse Actor"
     },
     {
       "group": "Kalir Pulse CVE",
       "victim": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse CVE"
     },
     {
       "group": "Kalir Pulse Ransomware",
       "victim": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse Ransomware"
     },
     {
       "group": "Kalir Pulse Wire",
       "victim": "The Wire — live underground feed · Pulse | Pulse",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse Wire"
     },
     {
       "group": "Kalir Pulse",
       "victim": "Pulse — Underground Intel",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Kalir Pulse"
     },
     {
       "group": "Ransomware.live",
       "victim": "Ransomware.live 👀 Live ransomware activity",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Ransomware.live"
     },
     {
       "group": "DailyDarkWeb",
       "victim": "Daily Dark Web",
       "country": "United States",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "DailyDarkWeb"
     },
     {
       "group": "Onion - Hunters Ransomware (Tor)",
       "victim": "Onion - Hunters Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Onion - Hunters Ransomware (Tor)"
     },
     {
       "group": "Onion - Cuba Ransomware (Tor)",
       "victim": "Onion - Cuba Ransomware (Tor)",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Onion - Cuba Ransomware (Tor)"
     },
     {
       "group": "Onion - AKO Ransomware (Tor)",
       "victim": "Onion - AKO Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "country": "Global",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "Onion - AKO Ransomware (Tor)"
+    },
+    {
+      "group": "TYPO3 (CVE-2026-125160)",
+      "victim": "TYPO3 CMS",
+      "country": "Global",
+      "date": "2026-11-30",
+      "source": "CISA KEV"
+    },
+    {
+      "group": "Rejetto (CVE-2026-61500)",
+      "victim": "HTTP File Server (HFS)",
+      "country": "Global",
+      "date": "2026-11-30",
+      "source": "CISA KEV"
     },
     {
       "group": "OSGeo (CVE-2026-120705)",
@@ -5071,20 +5399,6 @@
       "victim": "Core",
       "country": "Global",
       "date": "2026-11-27",
-      "source": "CISA KEV"
-    },
-    {
-      "group": "Hewlett Packard Enterprise (HPE) (CVE-2026-103406)",
-      "victim": "Juniper Session Smart Conductor and Session Smart Router",
-      "country": "Global",
-      "date": "2026-11-25",
-      "source": "CISA KEV"
-    },
-    {
-      "group": "Vates (CVE-2026-133469)",
-      "victim": "Xen Orchestra",
-      "country": "Global",
-      "date": "2026-11-25",
       "source": "CISA KEV"
     }
   ]
