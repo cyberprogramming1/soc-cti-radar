@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 04:36 (+04)",
+  "updated_at": "2026-12-02 09:19 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -1255,9 +1255,9 @@
     {
       "source": "BF.st DB Index",
       "category": "darkweb_cti",
-      "title": "BF.st DB Index — Source reachability note (HTTP Error 403: Forbidden).",
-      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Forum Announcement: Database Index",
+      "summary": "Forum Announcement: Database Index Databases Upgrades Search Escrow Hidden Service Extras Credits & Games Awards Ban List Show Team Rules & Policies Login Register BreachForums Leaks Forum Announcement Mark all as read T",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://bf.st/Announcement-Database-Index",
       "date": "2026-12-02"
@@ -1266,7 +1266,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actor",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actor",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1276,7 +1276,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1286,7 +1286,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs A",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs A",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1296,7 +1296,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Ac",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1306,7 +1306,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1316,7 +1316,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 109.0 + 25 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom silentra",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 64 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 171.0 + 90 LEAK VOL 100 k 0 KEV PULSE 5 -62 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom anubis r",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1325,9 +1325,9 @@
     {
       "source": "X LeakFarsi",
       "category": "darkweb_cti",
-      "title": "X LeakFarsi — Source reachability note (HTTP Error 403: Forbidden).",
-      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Leakfa (@leakfarsi) / X",
+      "summary": "Leakfa (@leakfarsi) / X Leakfa (@leakfarsi) / X Log in Sign up Log in Sign up Leakfa 298 posts Leakfa @leakfarsi A simple way to know if you are on the list of major security breaches. It's Free and without Ads. Contact ",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://x.com/leakfarsi",
       "date": "2026-12-02"
@@ -1336,7 +1336,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 7 + 6 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 2 + 7 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1659,8 +1659,8 @@
     {
       "source": "Onion - Darknet Forums (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Darknet Forums (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Darknet Forums (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darknet77vonbqeatfsnawm5jtnoci5z22mxay6cizmoucgmz52mwyad.onion/forums/",
@@ -1680,7 +1680,7 @@
       "source": "Onion - LockBit (Tor)",
       "category": "darkweb_cti",
       "title": "LockBit BLOG",
-      "summary": "1e38 LockBit BLOG Twitter How To Buy Bitcoin Contact us Press about us Affiliate Rules Mirrors new blog domain lockbit 5.0 0 D 0 H 0 M 0 S published New secure blog domain, with a multi-layered protection system against ",
+      "summary": "1e38 LockBit BLOG 2000 Twitter How To Buy Bitcoin Contact us Press about us Affiliate Rules Mirrors new blog domain lockbit 5.0 0 D 0 H 0 M 0 S published New secure blog domain, with a multi-layered protection system aga",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [
         "United States"
@@ -1935,8 +1935,8 @@
     {
       "source": "Onion - Washington Post (Tor)",
       "category": "darkweb_cti",
-      "title": "302 Found",
-      "summary": "302 Found Found The document has moved here .",
+      "title": "Onion - Washington Post (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://vfnmxpa6fo4jdpyq3yneqhglluweax2uclvxkytfpmpkp5rsl75ir5qd.onion",
@@ -1985,8 +1985,8 @@
     {
       "source": "Onion - Conti (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://htcltkjqoitnez5slo7fvhiou5lbno5bwczu7il2hmfpkowwdpj3q2yd.onion",
@@ -2575,6 +2575,36 @@
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
+    },
+    {
+      "cveID": "CVE-2026-141382",
+      "vendor": "Kalir Pulse CVE",
+      "product": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "name": "Reported via Kalir Pulse CVE: CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "dateAdded": "2026-12-02",
+      "ransomware": "Monitor / Reported",
+      "action": "Verify affected systems, check exploitation signals and apply security patches.",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes."
+    },
+    {
+      "cveID": "CVE-2026-137702",
+      "vendor": "Kalir Pulse CVE",
+      "product": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "name": "Reported via Kalir Pulse CVE: CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "dateAdded": "2026-12-02",
+      "ransomware": "Monitor / Reported",
+      "action": "Verify affected systems, check exploitation signals and apply security patches.",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes."
+    },
+    {
+      "cveID": "CVE-2026-140249",
+      "vendor": "Kalir Pulse CVE",
+      "product": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "name": "Reported via Kalir Pulse CVE: CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "dateAdded": "2026-12-02",
+      "ransomware": "Monitor / Reported",
+      "action": "Verify affected systems, check exploitation signals and apply security patches.",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes."
     }
   ],
   "iocs": [
@@ -3200,6 +3230,129 @@
       "type": "cve",
       "value": "CVE-2026-133323",
       "origin": "[CISA KEV] Mitel MiCollab",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-141382",
+      "origin": "[CISA KEV] Kalir Pulse CVE CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-137702",
+      "origin": "[CISA KEV] Kalir Pulse CVE CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-140249",
+      "origin": "[CISA KEV] Kalir Pulse CVE CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -4196,421 +4349,147 @@
   ],
   "active_apts": [
     {
-      "id": "rw_booba_project",
-      "name": "Booba Project (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 98,
-      "status_label": "Ransomware.live (5)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] SDI Diagnostic Imaging (2026-12-01T15:51)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[DO] DIECOM (2026-12-01T15:51)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] CSI Engineering, Inc. (2026-12-01T15:51)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Biological Dynamics (2026-12-01T15:52)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CH] The Dureco AG (2026-12-01T15:52)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_play",
-      "name": "play (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 98,
-      "status_label": "Ransomware.live (6)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] TFYLLC (2026-12-01T13:15)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Midtown Signs (2026-12-01T13:15)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Aria Systems (2026-12-01T13:14)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Signworx LLC (2026-12-01T13:14)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Kirby, Mathews & Walrath (2026-12-01T11:54)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CA] Canadian Music Centre (2026-12-01T11:53)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_kotik",
-      "name": "Kotik (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 84,
-      "status_label": "Ransomware.live (2)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] thewoundpros.com (2026-12-01T03:41)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CH] jettly.com (2026-12-01T03:38)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_wallstreet",
-      "name": "Wallstreet (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 84,
-      "status_label": "Ransomware.live (2)",
-      "focus": "Live ransomware & extortion activity (latest: AE)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[AE] Gulf Agency Company (2026-12-01T16:09)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CL] Integra Chile (2026-12-01T16:09)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_interlock",
-      "name": "interlock (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 84,
-      "status_label": "Ransomware.live (2)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Batten & Shaw, Inc. (2026-12-01T15:13)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] First Baptist Church of Durham (2026-12-01T15:13)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_aoqin",
-      "name": "Aoqin (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: CN)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[CN] Ningbo Gaofa (2026-12-01T03:50)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_deadlock",
-      "name": "Deadlock (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: MY)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[MY] Mandom (Malaysia) Sdn. Bhd (2026-12-01T14:51)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_hyflock",
-      "name": "HYFLOCK (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] blackhillsroofing (2026-12-01T06:52)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
       "id": "rw_n0n",
       "name": "N0n (APT / Ransomware Group)",
       "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 98,
+      "status_label": "Ransomware.live (7)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Company #313 (2026-12-02T00:07)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Company #312 (2026-12-02T00:07)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Company #311 (2026-12-02T00:06)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Company #310 (2026-12-02T00:06)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Company #309 (2026-12-02T00:05)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[GB] Company #308 (2026-12-02T00:04)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_vortex",
+      "name": "Vortex (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 98,
+      "status_label": "Ransomware.live (7)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Myriad (2026-12-02T01:03)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Axsome (2026-12-02T00:20)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Glaukos (2026-12-02T00:20)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] Naterra (2026-12-02T00:19)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Henry Schein (2026-12-02T00:19)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] Hoffman (2026-12-02T00:18)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_falcon",
+      "name": "Falcon (APT / Ransomware Group)",
+      "category": "finance",
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
@@ -4620,7 +4499,7 @@
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] Company #288 (2026-12-01T06:53)",
+          "title": "[US] Waters Corporation (2026-12-02T00:51)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4658,145 +4537,13 @@
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: GB)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[GB] B... P... (2026-12-01T18:01)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_incransom",
-      "name": "incransom (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: IN)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[IN] angleritech (2026-12-01T11:51)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_spacebears",
-      "name": "spacebears (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: BR)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[BR] Tarumã Distribuidora de Bebidas (2026-12-01T06:01)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_takahashi",
-      "name": "takahashi (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
       "focus": "Live ransomware & extortion activity (latest: US)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] iBUYPOWER (2026-12-01T16:29)",
+          "title": "[US] Shook, Hardy & Bacon (2026-12-02T00:17)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4826,182 +4573,264 @@
           "url": "https://attack.mitre.org/techniques/T1486/"
         }
       ]
+    },
+    {
+      "id": "rw_anubis",
+      "name": "anubis (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: Global)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] Delco Trailers (2026-12-02T00:23)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "kalir_critical_group",
+      "name": "Critical Group (Threat Actor)",
+      "category": "espionage",
+      "level": "HIGH",
+      "activity_score": 75,
+      "status_label": "Kalir Pulse Actor (1)",
+      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
+      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
+      "scenario": "c2_lateral",
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1071.001",
+          "name": "Web Protocols",
+          "tactic": "Command And Control",
+          "url": "https://attack.mitre.org/techniques/T1071/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ],
+      "mentions": [
+        {
+          "source": "Kalir Pulse Actor",
+          "title": "Actor Files — underground actors · Pulse | Pulse",
+          "url": "https://pulse.kalir.io/en/actors"
+        }
+      ]
     }
   ],
   "live_ransomware": [
     {
+      "group": "Vortex",
+      "victim": "Myriad",
+      "country": "US",
+      "date": "2026-12-02T01:03",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Falcon",
+      "victim": "Waters Corporation",
+      "country": "US",
+      "date": "2026-12-02T00:51",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "anubis",
+      "victim": "Delco Trailers",
+      "country": "Global",
+      "date": "2026-12-02T00:23",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "Axsome",
+      "country": "US",
+      "date": "2026-12-02T00:20",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "Glaukos",
+      "country": "US",
+      "date": "2026-12-02T00:20",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "Naterra",
+      "country": "Global",
+      "date": "2026-12-02T00:19",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "Henry Schein",
+      "country": "US",
+      "date": "2026-12-02T00:19",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "Hoffman",
+      "country": "Global",
+      "date": "2026-12-02T00:18",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Vortex",
+      "victim": "MiMedx",
+      "country": "US",
+      "date": "2026-12-02T00:17",
+      "source": "Ransomware.live API"
+    },
+    {
       "group": "SilentRansomGroup",
-      "victim": "B... P...",
-      "country": "GB",
-      "date": "2026-12-01T18:01",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "takahashi",
-      "victim": "iBUYPOWER",
+      "victim": "Shook, Hardy & Bacon",
       "country": "US",
-      "date": "2026-12-01T16:29",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Wallstreet",
-      "victim": "Gulf Agency Company",
-      "country": "AE",
-      "date": "2026-12-01T16:09",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Wallstreet",
-      "victim": "Integra Chile",
-      "country": "CL",
-      "date": "2026-12-01T16:09",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "interlock",
-      "victim": "Batten & Shaw, Inc.",
-      "country": "US",
-      "date": "2026-12-01T15:13",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "interlock",
-      "victim": "First Baptist Church of Durham",
-      "country": "US",
-      "date": "2026-12-01T15:13",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Booba Project",
-      "victim": "SDI Diagnostic Imaging",
-      "country": "US",
-      "date": "2026-12-01T15:51",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Booba Project",
-      "victim": "DIECOM",
-      "country": "DO",
-      "date": "2026-12-01T15:51",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Booba Project",
-      "victim": "CSI Engineering, Inc.",
-      "country": "US",
-      "date": "2026-12-01T15:51",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Booba Project",
-      "victim": "Biological Dynamics",
-      "country": "US",
-      "date": "2026-12-01T15:52",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Booba Project",
-      "victim": "The Dureco AG",
-      "country": "CH",
-      "date": "2026-12-01T15:52",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Deadlock",
-      "victim": "Mandom (Malaysia) Sdn. Bhd",
-      "country": "MY",
-      "date": "2026-12-01T14:51",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "TFYLLC",
-      "country": "US",
-      "date": "2026-12-01T13:15",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Midtown Signs",
-      "country": "US",
-      "date": "2026-12-01T13:15",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Aria Systems",
-      "country": "US",
-      "date": "2026-12-01T13:14",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Signworx LLC",
-      "country": "US",
-      "date": "2026-12-01T13:14",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Kirby, Mathews & Walrath",
-      "country": "US",
-      "date": "2026-12-01T11:54",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Canadian Music Centre",
-      "country": "CA",
-      "date": "2026-12-01T11:53",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "incransom",
-      "victim": "angleritech",
-      "country": "IN",
-      "date": "2026-12-01T11:51",
+      "date": "2026-12-02T00:17",
       "source": "Ransomware.live API"
     },
     {
       "group": "N0n",
-      "victim": "Company #288",
+      "victim": "Company #313",
       "country": "US",
-      "date": "2026-12-01T06:53",
+      "date": "2026-12-02T00:07",
       "source": "Ransomware.live API"
     },
     {
-      "group": "HYFLOCK",
-      "victim": "blackhillsroofing",
+      "group": "N0n",
+      "victim": "Company #312",
       "country": "US",
-      "date": "2026-12-01T06:52",
+      "date": "2026-12-02T00:07",
       "source": "Ransomware.live API"
     },
     {
-      "group": "spacebears",
-      "victim": "Tarumã Distribuidora de Bebidas",
-      "country": "BR",
-      "date": "2026-12-01T06:01",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Aoqin",
-      "victim": "Ningbo Gaofa",
-      "country": "CN",
-      "date": "2026-12-01T03:50",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Kotik",
-      "victim": "thewoundpros.com",
+      "group": "N0n",
+      "victim": "Company #311",
       "country": "US",
-      "date": "2026-12-01T03:41",
+      "date": "2026-12-02T00:06",
       "source": "Ransomware.live API"
     },
     {
-      "group": "Kotik",
-      "victim": "jettly.com",
-      "country": "CH",
-      "date": "2026-12-01T03:38",
+      "group": "N0n",
+      "victim": "Company #310",
+      "country": "US",
+      "date": "2026-12-02T00:06",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #309",
+      "country": "US",
+      "date": "2026-12-02T00:05",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #308",
+      "country": "GB",
+      "date": "2026-12-02T00:04",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #307",
+      "country": "Global",
+      "date": "2026-12-02T00:04",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #306",
+      "country": "Global",
+      "date": "2026-12-02T00:03",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #305",
+      "country": "US",
+      "date": "2026-12-02T00:02",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #304",
+      "country": "US",
+      "date": "2026-12-02T00:01",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #303",
+      "country": "US",
+      "date": "2026-12-02T00:01",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #302",
+      "country": "Global",
+      "date": "2026-12-02T00:00",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #301",
+      "country": "US",
+      "date": "2026-12-02T00:00",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #300",
+      "country": "US",
+      "date": "2026-12-01T23:59",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Company #299",
+      "country": "US",
+      "date": "2026-12-01T23:58",
       "source": "Ransomware.live API"
     },
     {
