@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 04:59 (+04)",
+  "updated_at": "2026-12-11 06:07 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -1257,7 +1257,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Ac",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1267,7 +1267,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1277,7 +1277,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVE",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVE",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1287,7 +1287,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1297,7 +1297,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1307,7 +1307,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 71 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 174.0 + 54 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom evers",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 69 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 169.0 + 19 LEAK VOL 294.8 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom evers",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1620,8 +1620,8 @@
     {
       "source": "Onion - Dread #2 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #2 (Tor)",
-      "summary": "Fetched data from Onion - Dread #2 (Tor).",
+      "title": "Onion - Dread #2 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytognbh7m5nlmqsogzzlxjy75iuxkulewbhxcorupbqahact2yd.onion/",
@@ -1650,8 +1650,8 @@
     {
       "source": "Onion - Darknet Forums (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Darknet Forums (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - Darknet Forums (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darknet77vonbqeatfsnawm5jtnoci5z22mxay6cizmoucgmz52mwyad.onion/forums/",
@@ -1670,10 +1670,12 @@
     {
       "source": "Onion - LockBit (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - LockBit (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "LockBit BLOG",
+      "summary": "1e38 LockBit BLOG 2000 Twitter How To Buy Bitcoin Contact us Press about us Affiliate Rules Mirrors new blog domain lockbit 5.0 0 D 0 H 0 M 0 S published New secure blog domain, with a multi-layered protection system aga",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
-      "countries": [],
+      "countries": [
+        "United States"
+      ],
       "url": "http://lockbit3753ekiocyo5epmpy6klmejchjtzddoekjlnt6mu3qh4de2id.onion/",
       "date": "2026-12-11"
     },
@@ -1820,10 +1822,12 @@
     {
       "source": "Onion - Bellingcat (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Bellingcat (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
+      "title": "bellingcat - the home of online investigations",
+      "summary": "bellingcat - the home of online investigations bellingcat - the home of online investigations Investigations Resources Ukraine Workshops EN Русский Français Español Deutsch Українська Donate Search for: Investigations Re",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [
+        "Ukraine"
+      ],
       "url": "http://bellcatmbguthn3age23lrbseln2lryzv3mt7whis7ktjw4qrestbzad.onion/",
       "date": "2026-12-11"
     },
@@ -1870,10 +1874,12 @@
     {
       "source": "Onion - CBC (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - CBC (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Welcome | CBC / Radio Canada | SecureDrop",
+      "summary": "Welcome | CBC / Radio Canada | SecureDrop Your Tor Browser's Security Level is too low. Use the button in your browser’s toolbar to change it. How to change your security level Click the in the toolbar above Click Settin",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
+      "countries": [
+        "Canada"
+      ],
       "url": "http://gppg43zz5d2yfuom3yfmxnnokn3zj4mekt55onlng3zs653ty4fio6qd.onion",
       "date": "2026-12-11"
     },
@@ -1900,8 +1906,8 @@
     {
       "source": "Onion - HuffPost (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - HuffPost (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - HuffPost (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ppw2pmtagxykinex6uubypsommtrcg6ytdh6bcr6agq2wxnrweao4cad.onion",
@@ -1960,9 +1966,9 @@
     {
       "source": "Conti News Clearnet",
       "category": "darkweb_cti",
-      "title": "Conti News Clearnet — Source reachability note (<urlopen error _ssl.c:1001: The handshake operation timed out>).",
-      "summary": "Source reachability note (<urlopen error _ssl.c:1001: The handshake operation timed out>).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Conti News Clearnet",
+      "summary": "Fetched data from Conti News Clearnet.",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://conti.news",
       "date": "2026-12-11"
@@ -4599,6 +4605,50 @@
       ]
     },
     {
+      "id": "rw_bravox",
+      "name": "bravox (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: DE)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[DE] LBB Treuhand (2026-12-10T21:36)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
       "id": "rw_everest",
       "name": "everest (APT / Ransomware Group)",
       "category": "finance",
@@ -4726,6 +4776,13 @@
     }
   ],
   "live_ransomware": [
+    {
+      "group": "bravox",
+      "victim": "LBB Treuhand",
+      "country": "DE",
+      "date": "2026-12-10T21:36",
+      "source": "Ransomware.live API"
+    },
     {
       "group": "everstake",
       "victim": "tr*****h.com",
@@ -4892,13 +4949,6 @@
       "victim": "Company #374",
       "country": "US",
       "date": "2026-12-10T09:54",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #373",
-      "country": "US",
-      "date": "2026-12-10T09:53",
       "source": "Ransomware.live API"
     },
     {
