@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:22 (+04)",
+  "updated_at": "2026-12-15 13:01 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -732,7 +732,7 @@
       "source": "The Hacker News RSS",
       "category": "global_cyber",
       "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inbox",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' i",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [
         "United States"
@@ -772,6 +772,38 @@
     },
     {
       "source": "BleepingComputer",
+      "category": "darkweb_cti",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "date": "Tue, 15 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "global_cyber",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "date": "Tue, 15 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [
+        "United States"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "date": "Tue, 15 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
       "category": "global_cyber",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
@@ -781,34 +813,16 @@
       "date": "Mon, 14 Dec 2026"
     },
     {
-      "source": "BleepingComputer",
-      "category": "darkweb_cti",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "date": "Mon, 14 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
+      "source": "SecurityWeek",
       "category": "global_cyber",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on Securi",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "date": "Mon, 14 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "darkweb_cti",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million i",
-      "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "date": "Mon, 14 Dec 2026"
+      "countries": [
+        "Israel"
+      ],
+      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "date": "Tue, 15 Dec 2026"
     },
     {
       "source": "SecurityWeek",
@@ -838,16 +852,6 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "date": "Mon, 14 Dec 2026"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "global_cyber",
-      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared ",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [],
-      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
       "date": "Mon, 14 Dec 2026"
     },
     {
@@ -978,6 +982,16 @@
     {
       "source": "Securelist (Kaspersky)",
       "category": "global_cyber",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "date": "Tue, 15 Dec 2026"
+    },
+    {
+      "source": "Securelist (Kaspersky)",
+      "category": "global_cyber",
       "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
       "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
@@ -1004,16 +1018,6 @@
       "countries": [],
       "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
       "date": "Thu, 10 Dec 2026"
-    },
-    {
-      "source": "Securelist (Kaspersky)",
-      "category": "darkweb_cti",
-      "title": "Kaspersky Security Bulletin 2026. Statistics",
-      "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
-      "countries": [],
-      "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
-      "date": "Tue, 08 Dec 2026"
     },
     {
       "source": "Hatless1der",
@@ -1251,9 +1255,9 @@
     {
       "source": "BF.st DB Index",
       "category": "darkweb_cti",
-      "title": "Forum Announcement: Database Index",
-      "summary": "Forum Announcement: Database Index Databases Upgrades Search Escrow Hidden Service Extras Credits & Games Awards Ban List Show Team Rules & Policies Login Register BreachForums Leaks Forum Announcement Mark all as read T",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "title": "BF.st DB Index — Source reachability note (HTTP Error 403: Forbidden).",
+      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://bf.st/Announcement-Database-Index",
       "date": "2026-12-15"
@@ -1262,7 +1266,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs Acto",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs Act",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1272,7 +1276,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief ES",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief E",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1282,7 +1286,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs ",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1292,7 +1296,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs A",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1302,7 +1306,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief ES",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief E",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1312,7 +1316,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 49 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 112.0 + 62 LEAK VOL 8.1 M -97 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom safepay",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 53 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 120.0 + 131 LEAK VOL 1.2 M -84 KEV PULSE 11 0 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom endzon",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1321,9 +1325,9 @@
     {
       "source": "X LeakFarsi",
       "category": "darkweb_cti",
-      "title": "Leakfa (@leakfarsi) / X",
-      "summary": "Leakfa (@leakfarsi) / X Leakfa (@leakfarsi) / X Log in Sign up Log in Sign up Leakfa 299 posts Leakfa @leakfarsi A simple way to know if you are on the list of major security breaches. It's Free and without Ads. Contact ",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "title": "X LeakFarsi — Source reachability note (HTTP Error 403: Forbidden).",
+      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://x.com/leakfarsi",
       "date": "2026-12-15"
@@ -1332,7 +1336,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 7 + 5 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 5 + 7 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1615,8 +1619,8 @@
     {
       "source": "Onion - Dread #1 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #1 (Tor)",
-      "summary": "Fetched data from Onion - Dread #1 (Tor).",
+      "title": "Onion - Dread #1 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
@@ -1625,8 +1629,8 @@
     {
       "source": "Onion - Dread #2 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #2 (Tor)",
-      "summary": "Fetched data from Onion - Dread #2 (Tor).",
+      "title": "Onion - Dread #2 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytognbh7m5nlmqsogzzlxjy75iuxkulewbhxcorupbqahact2yd.onion/",
@@ -1665,8 +1669,8 @@
     {
       "source": "Onion - Hunters Ransomware (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Hunters Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Hunters Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://hunters55rdxciehoqzwv7vgyv6nt37tbwax2reroyzxhou7my5ejyid.onion/",
@@ -1675,12 +1679,10 @@
     {
       "source": "Onion - LockBit (Tor)",
       "category": "darkweb_cti",
-      "title": "LockBit BLOG",
-      "summary": "1e38 LockBit BLOG 2000 Twitter How To Buy Bitcoin Contact us Press about us Affiliate Rules Mirrors new blog domain lockbit 5.0 0 D 0 H 0 M 0 S published New secure blog domain, with a multi-layered protection system aga",
+      "title": "Onion - LockBit (Tor)",
+      "summary": "88c Predis\\Response\\ServerException Object ( [message:protected] => MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, bec",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
-      "countries": [
-        "United States"
-      ],
+      "countries": [],
       "url": "http://lockbit3753ekiocyo5epmpy6klmejchjtzddoekjlnt6mu3qh4de2id.onion/",
       "date": "2026-12-15"
     },
@@ -1697,8 +1699,8 @@
     {
       "source": "Onion - OmegaLock (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - OmegaLock (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - OmegaLock (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion/",
@@ -1707,9 +1709,9 @@
     {
       "source": "Hackread - Anonymous",
       "category": "darkweb_cti",
-      "title": "One moment, please...",
-      "summary": "One moment, please... Loader Please wait while your request is being verified...",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
+      "title": "Anonymous - Hackread - Cybersecurity News, Data Breaches, AI and More",
+      "summary": "Anonymous - Hackread - Cybersecurity News, Data Breaches, AI and More Hacking News Leaks WikiLeaks Anonymous Technology Android Apple Google Microsoft Samsung 3D How To Artificial Intelligence Machine Learning Cyber Crim",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/anonymous/",
       "date": "2026-12-15"
@@ -1717,9 +1719,9 @@
     {
       "source": "Hackread - Leaks Affairs",
       "category": "darkweb_cti",
-      "title": "One moment, please...",
-      "summary": "One moment, please... Loader Please wait while your request is being verified...",
-      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
+      "title": "Leaks - Hackread - Cybersecurity News, Data Breaches, AI and More",
+      "summary": "Leaks - Hackread - Cybersecurity News, Data Breaches, AI and More Hacking News Leaks WikiLeaks Anonymous Technology Android Apple Google Microsoft Samsung 3D How To Artificial Intelligence Machine Learning Cyber Crime Ph",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/leaks-affairs/",
       "date": "2026-12-15"
@@ -1869,8 +1871,8 @@
     {
       "source": "Onion - Bloomberg News (Tor)",
       "category": "darkweb_cti",
-      "title": "Welcome | Bloomberg | SecureDrop",
-      "summary": "Welcome | Bloomberg | SecureDrop Your Tor Browser's Security Level is too low. Use the button in your browser’s toolbar to change it. How to change your security level Click the in the toolbar above Click Settings to ope",
+      "title": "Onion - Bloomberg News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ogdwaroarq4p6rnfn2hl4crvldyruyc2g24435qtxmd3twhevg7dsqid.onion",
@@ -1911,8 +1913,8 @@
     {
       "source": "Onion - HuffPost (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - HuffPost (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - HuffPost (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://ppw2pmtagxykinex6uubypsommtrcg6ytdh6bcr6agq2wxnrweao4cad.onion",
@@ -1991,8 +1993,8 @@
     {
       "source": "Onion - Conti News (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti News (Tor)",
-      "summary": "Fetched data from Onion - Conti News (Tor).",
+      "title": "Onion - Conti News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://continewsnv5otx5kaoje7krkto2qbu3gtqef22mnr7eaxw3y6ncz3ad.onion.ly/",
@@ -2576,6 +2578,47 @@
   "iocs": [
     {
       "type": "cve",
+      "value": "CVE-2026-142748",
+      "origin": "[BleepingComputer] Hackers automate NemesIIS exploitation with self-spreading malware",
+      "level": "HIGH",
+      "score": 65,
+      "reasons": [
+        "CISA KEV (+55)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: N/A for CVE",
+        "AbuseIPDB: IP only",
+        "OTX: N/A for CVE",
+        "Shodan: IP only",
+        "CISA KEV: Known exploited vulnerability (+55)"
+      ],
+      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "score_add": 0,
+          "result": "VirusTotal: N/A for CVE"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "score_add": 0,
+          "result": "OTX: N/A for CVE"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
+    {
+      "type": "cve",
       "value": "CVE-2026-140097",
       "origin": "[SecurityWeek] Critical Vite Vulnerability Exploited Before CVE Publication",
       "level": "HIGH",
@@ -2619,47 +2662,6 @@
       "type": "cve",
       "value": "CVE-2026-0342",
       "origin": "[CISA Advisories] CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "level": "HIGH",
-      "score": 65,
-      "reasons": [
-        "CISA KEV (+55)"
-      ],
-      "source_results": [
-        "URLhaus: clean / not listed",
-        "VirusTotal: N/A for CVE",
-        "AbuseIPDB: IP only",
-        "OTX: N/A for CVE",
-        "Shodan: IP only",
-        "CISA KEV: Known exploited vulnerability (+55)"
-      ],
-      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
-      "checks": {
-        "urlhaus": {
-          "score_add": 0,
-          "result": "URLhaus: clean / not listed"
-        },
-        "virustotal": {
-          "score_add": 0,
-          "result": "VirusTotal: N/A for CVE"
-        },
-        "abuseipdb": {
-          "score_add": 0,
-          "result": "AbuseIPDB: IP only"
-        },
-        "otx": {
-          "score_add": 0,
-          "result": "OTX: N/A for CVE"
-        },
-        "shodan": {
-          "score_add": 0,
-          "result": "Shodan: IP only"
-        }
-      }
-    },
-    {
-      "type": "cve",
-      "value": "CVE-2026-142748",
-      "origin": "[Securelist (Kaspersky)] Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3192,7 +3194,7 @@
     {
       "type": "domain",
       "value": "asp.net",
-      "origin": "[Securelist (Kaspersky)] Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "origin": "[BleepingComputer] Hackers automate NemesIIS exploitation with self-spreading malware",
       "level": "HIGH",
       "score": 45,
       "reasons": [
@@ -4392,6 +4394,60 @@
       ]
     },
     {
+      "id": "rw_endzone",
+      "name": "EndZone (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 90,
+      "status_label": "Ransomware.live (3)",
+      "focus": "Live ransomware & extortion activity (latest: Global)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] Fabtek Aero (2026-12-15T03:21)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] Jakacki Bag & Barrel, Inc (2026-12-15T03:21)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] M********** I** (2026-12-15T03:21)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
       "id": "rw_iah6477",
       "name": "iah6477 (APT / Ransomware Group)",
       "category": "finance",
@@ -4615,9 +4671,68 @@
           "url": "https://attack.mitre.org/techniques/T1486/"
         }
       ]
+    },
+    {
+      "id": "kalir_critical_group",
+      "name": "Critical Group (Threat Actor)",
+      "category": "espionage",
+      "level": "HIGH",
+      "activity_score": 75,
+      "status_label": "Kalir Pulse Actor (1)",
+      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
+      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
+      "scenario": "c2_lateral",
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1071.001",
+          "name": "Web Protocols",
+          "tactic": "Command And Control",
+          "url": "https://attack.mitre.org/techniques/T1071/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ],
+      "mentions": [
+        {
+          "source": "Kalir Pulse Actor",
+          "title": "Actor Files — underground actors · Pulse | Pulse",
+          "url": "https://pulse.kalir.io/en/actors"
+        }
+      ]
     }
   ],
   "live_ransomware": [
+    {
+      "group": "EndZone",
+      "victim": "Fabtek Aero",
+      "country": "Global",
+      "date": "2026-12-15T03:21",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "EndZone",
+      "victim": "Jakacki Bag & Barrel, Inc",
+      "country": "Global",
+      "date": "2026-12-15T03:21",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "EndZone",
+      "victim": "M********** I**",
+      "country": "Global",
+      "date": "2026-12-15T03:21",
+      "source": "Ransomware.live API"
+    },
     {
       "group": "Gorgona",
       "victim": "fi*********ub.ru",
@@ -4773,39 +4888,11 @@
       "source": "Ransomware.live API"
     },
     {
-      "group": "2027 Dataleaks",
-      "victim": "FNZ Bank SE",
-      "country": "DE",
-      "date": "2026-12-14T16:23",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "Larson Gross",
-      "country": "Global",
-      "date": "2026-12-14T16:22",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "Macpherson Kelley",
-      "country": "Global",
-      "date": "2026-12-14T16:21",
-      "source": "Ransomware.live API"
-    },
-    {
       "group": "The Hacker News RSS",
       "victim": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
       "country": "Global",
       "date": "Mon, 14 Dec 2026",
       "source": "The Hacker News RSS"
-    },
-    {
-      "group": "BleepingComputer",
-      "victim": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "country": "Global",
-      "date": "Mon, 14 Dec 2026",
-      "source": "BleepingComputer"
     },
     {
       "group": "SecurityWeek",
@@ -4893,7 +4980,7 @@
     },
     {
       "group": "Onion - Hunters Ransomware (Tor)",
-      "victim": "Onion - Hunters Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "victim": "Onion - Hunters Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "country": "Global",
       "date": "2026-12-15",
       "source": "Onion - Hunters Ransomware (Tor)"
@@ -4929,6 +5016,13 @@
     {
       "group": "Fortinet (CVE-2026-147577)",
       "victim": "FortiAnalyzer and FortiManager",
+      "country": "Global",
+      "date": "2026-12-10",
+      "source": "CISA KEV"
+    },
+    {
+      "group": "Palo Alto Networks (CVE-2026-0342)",
+      "victim": "PAN-OS",
       "country": "Global",
       "date": "2026-12-10",
       "source": "CISA KEV"
