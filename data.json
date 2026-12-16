@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 20:25 (+04)",
+  "updated_at": "2026-12-16 22:36 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -730,6 +730,38 @@
   "news": [
     {
       "source": "The Hacker News RSS",
+      "category": "global_cyber",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [
+        "Germany"
+      ],
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "date": "Wed, 16 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "darkweb_cti",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The acces",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "date": "Wed, 16 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "global_cyber",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an I",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "date": "Wed, 16 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
       "category": "darkweb_cti",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that",
@@ -739,33 +771,25 @@
       "date": "Wed, 16 Dec 2026"
     },
     {
-      "source": "The Hacker News RSS",
-      "category": "global_cyber",
-      "title": "Rebuild the planet",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked ",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "date": "Wed, 16 Dec 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
-      "category": "global_cyber",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "date": "Wed, 16 Dec 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
+      "source": "BleepingComputer",
       "category": "darkweb_cti",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which rela",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "date": "Wed, 16 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
+      "countries": [
+        "Israel"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
       "date": "Wed, 16 Dec 2026"
     },
     {
@@ -786,26 +810,6 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "date": "Wed, 16 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "darkweb_cti",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "date": "Wed, 16 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "global_cyber",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
       "date": "Wed, 16 Dec 2026"
     },
     {
@@ -1262,7 +1266,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors ",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1272,7 +1276,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES PT",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES P",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1282,7 +1286,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Act",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1292,7 +1296,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Acto",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Act",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1302,7 +1306,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES PT",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES P",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1312,7 +1316,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 46 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 104.0 -1 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom aurora rec",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 40 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 91.0 + 21 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom rhysida r",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1321,9 +1325,9 @@
     {
       "source": "X LeakFarsi",
       "category": "darkweb_cti",
-      "title": "Leakfa (@leakfarsi) / X",
-      "summary": "Leakfa (@leakfarsi) / X Leakfa (@leakfarsi) / X Log in Sign up Log in Sign up Leakfa 299 posts Leakfa @leakfarsi A simple way to know if you are on the list of major security breaches. It's Free and without Ads. Contact ",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "title": "X LeakFarsi — Source reachability note (HTTP Error 403: Forbidden).",
+      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://x.com/leakfarsi",
       "date": "2026-12-16"
@@ -1332,7 +1336,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 8 + 5 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 3 + 9 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1605,8 +1609,8 @@
     {
       "source": "Onion - Tenebris (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Tenebris (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Frontpage - Tenebris",
+      "summary": "1e30 Frontpage - Tenebris | frontpage all tenebris | points Search Login Register Login or Register Translate Machine-generated translations may contain errors. ? × New here? Here's the short version. Pick a language bel",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://tenebrispoyfrcup4k24lciwrh4gc5735hmld4dweq7his7zh423opqd.onion/",
@@ -2411,8 +2415,8 @@
     {
       "source": "Onion - Alec Muffett Blog (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Alec Muffett Blog (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Alec Muffett Blog (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://amuffettdexn6r5s4lt45b6mlrgmsmo56szaaighyjurp4ccuj63zkad.onion/blog",
@@ -2421,151 +2425,151 @@
   ],
   "cves": [
     {
-      "cveID": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "dateAdded": "2026-12-15",
+      "cveID": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-15",
+      "cveID": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-11",
+      "cveID": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-136858",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "dateAdded": "2026-12-10",
+      "cveID": "CVE-2026-120017",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-147577",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-10",
+      "cveID": "CVE-2025-29927",
+      "vendor": "Vercel",
+      "product": "Next.js",
+      "name": "Vercel Next.js Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-16",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes."
+    },
+    {
+      "cveID": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-0342",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "dateAdded": "2026-12-10",
+      "cveID": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-105519",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "dateAdded": "2026-12-10",
+      "cveID": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-23871",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "dateAdded": "2026-12-09",
-      "ransomware": "Unknown",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
-    },
-    {
-      "cveID": "CVE-2026-52910",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "dateAdded": "2026-12-09",
-      "ransomware": "Unknown",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
-    },
-    {
-      "cveID": "CVE-2026-142748",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "name": "Microsoft .NET Framework Code Injection Vulnerability",
-      "dateAdded": "2026-12-09",
-      "ransomware": "Known",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
-    },
-    {
-      "cveID": "CVE-2026-145717",
+      "cveID": "CVE-2026-41225",
       "vendor": "F5",
-      "product": "BIG-IP APM",
-      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "dateAdded": "2026-12-09",
+      "product": "BIG-IP",
+      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-144435",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-12-09",
+      "cveID": "CVE-2025-54249",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-131530",
-      "vendor": "Cisco",
-      "product": "Secure Email Gateway",
-      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "dateAdded": "2026-12-09",
+      "cveID": "CVE-2025-4576",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-145693",
-      "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "dateAdded": "2026-12-07",
+      "cveID": "CVE-2025-4123",
+      "vendor": "Grafana",
+      "product": "Grafana",
+      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
     },
     {
-      "cveID": "CVE-2026-139934",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-04",
+      "cveID": "CVE-2025-4388",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "dateAdded": "2026-12-16",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
+    },
+    {
+      "cveID": "CVE-2025-46337",
+      "vendor": "ADOdb",
+      "product": "ADOdb",
+      "name": "ADOdb SQL Injection Vulnerability",
+      "dateAdded": "2026-12-16",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
+    },
+    {
+      "cveID": "CVE-2024-38474",
+      "vendor": "Apache",
+      "product": "HTTP Server",
+      "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-16",
       "ransomware": "Unknown",
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules."
@@ -2618,47 +2622,6 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-120017",
-      "origin": "[The Hacker News RSS] Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Acco",
-      "level": "HIGH",
-      "score": 65,
-      "reasons": [
-        "CISA KEV (+55)"
-      ],
-      "source_results": [
-        "URLhaus: clean / not listed",
-        "VirusTotal: N/A for CVE",
-        "AbuseIPDB: IP only",
-        "OTX: N/A for CVE",
-        "Shodan: IP only",
-        "CISA KEV: Known exploited vulnerability (+55)"
-      ],
-      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
-      "checks": {
-        "urlhaus": {
-          "score_add": 0,
-          "result": "URLhaus: clean / not listed"
-        },
-        "virustotal": {
-          "score_add": 0,
-          "result": "VirusTotal: N/A for CVE"
-        },
-        "abuseipdb": {
-          "score_add": 0,
-          "result": "AbuseIPDB: IP only"
-        },
-        "otx": {
-          "score_add": 0,
-          "result": "OTX: N/A for CVE"
-        },
-        "shodan": {
-          "score_add": 0,
-          "result": "Shodan: IP only"
-        }
-      }
-    },
-    {
-      "type": "cve",
       "value": "CVE-2026-142383",
       "origin": "[SecurityWeek] Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "level": "HIGH",
@@ -2700,8 +2663,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-142119",
-      "origin": "[CISA KEV] ONLYOFFICE Workspace",
+      "value": "CVE-2022-32793",
+      "origin": "[CISA KEV] Apple Multiple Products",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2741,8 +2704,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-123903",
-      "origin": "[CISA KEV] Broadcom VMware vCenter Server",
+      "value": "CVE-2022-26771",
+      "origin": "[CISA KEV] Apple Multiple Products",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2782,8 +2745,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-140097",
-      "origin": "[CISA KEV] Vite Vite",
+      "value": "CVE-2024-3157",
+      "origin": "[CISA KEV] Google Chromium",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2823,8 +2786,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-136858",
-      "origin": "[CISA KEV] JetBrains TeamCity",
+      "value": "CVE-2026-120017",
+      "origin": "[CISA KEV] SAP NetWeaver AS ABAP and ABAP Platform",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2864,8 +2827,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-147577",
-      "origin": "[CISA KEV] Fortinet FortiAnalyzer and FortiManager",
+      "value": "CVE-2025-29927",
+      "origin": "[CISA KEV] Vercel Next.js",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2905,8 +2868,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-0342",
-      "origin": "[CISA KEV] Palo Alto Networks PAN-OS",
+      "value": "CVE-2026-86934",
+      "origin": "[CISA KEV] Claris FileMaker Server",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2946,8 +2909,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-105519",
-      "origin": "[CISA KEV] Microsoft Windows",
+      "value": "CVE-2026-58072",
+      "origin": "[CISA KEV] Veeam Service Provider Console",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -2987,8 +2950,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-23871",
-      "origin": "[CISA KEV] Meta Platforms WhatsApp",
+      "value": "CVE-2026-58073",
+      "origin": "[CISA KEV] Veeam Service Provider Console",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3028,8 +2991,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-52910",
-      "origin": "[CISA KEV] Linux Kernel",
+      "value": "CVE-2026-41225",
+      "origin": "[CISA KEV] F5 BIG-IP",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3069,8 +3032,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-142748",
-      "origin": "[CISA KEV] Microsoft .NET Framework",
+      "value": "CVE-2025-54249",
+      "origin": "[CISA KEV] Adobe Experience Manager",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3110,8 +3073,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-145717",
-      "origin": "[CISA KEV] F5 BIG-IP APM",
+      "value": "CVE-2025-4576",
+      "origin": "[CISA KEV] Liferay Portal and DXP",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3151,8 +3114,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-144435",
-      "origin": "[CISA KEV] F5 AI Guardrails and Red Team",
+      "value": "CVE-2025-4123",
+      "origin": "[CISA KEV] Grafana Grafana",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3192,8 +3155,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-131530",
-      "origin": "[CISA KEV] Cisco Secure Email Gateway",
+      "value": "CVE-2025-4388",
+      "origin": "[CISA KEV] Liferay Portal and DXP",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3233,8 +3196,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-145693",
-      "origin": "[CISA KEV] Microsoft Exchange Server",
+      "value": "CVE-2025-46337",
+      "origin": "[CISA KEV] ADOdb ADOdb",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -3274,8 +3237,8 @@
     },
     {
       "type": "cve",
-      "value": "CVE-2026-139934",
-      "origin": "[CISA KEV] Microsoft Azure API Management (APIM)",
+      "value": "CVE-2024-38474",
+      "origin": "[CISA KEV] Apache HTTP Server",
       "level": "HIGH",
       "score": 65,
       "reasons": [
@@ -4273,6 +4236,75 @@
   ],
   "active_apts": [
     {
+      "id": "rw_sanguis",
+      "name": "Sanguis (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 98,
+      "status_label": "Ransomware.live (6)",
+      "focus": "Live ransomware & extortion activity (latest: AE)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[AE] GARGASH GROUP (2026-12-16T13:59)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[KW] AL SHIRAWI GROUP (2026-12-16T13:58)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[AE] ALI & SONS HOLDING (2026-12-16T13:57)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[SA] RAWABI HOLDING (2026-12-16T13:57)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[AE] CHALHOUB GROUP (2026-12-16T13:56)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] EYEWA RECRUITMENT (2026-12-16T13:56)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
       "id": "rw_vortex",
       "name": "Vortex (APT / Ransomware Group)",
       "category": "finance",
@@ -4306,124 +4338,6 @@
         {
           "source": "Ransomware.live API",
           "title": "[US] BioMarin (2026-12-16T02:59)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_braincipher",
-      "name": "BrainCipher (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 96,
-      "status_label": "Ransomware.live (4)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] liveops.com (2026-12-15T19:27)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] meadhunt.com (2026-12-15T19:27)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CA] nshealth.ca (2026-12-15T19:26)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[GB] pelotongroup.com (2026-12-15T19:25)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "rw_play",
-      "name": "play (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 96,
-      "status_label": "Ransomware.live (4)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Assured Storm Protection (2026-12-15T20:54)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CL] Nuso (2026-12-15T20:53)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[GB] Western Water (2026-12-15T20:53)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] A la mode (2026-12-15T20:52)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4558,6 +4472,55 @@
       ]
     },
     {
+      "id": "rw_rhysida",
+      "name": "rhysida (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "CRITICAL",
+      "activity_score": 84,
+      "status_label": "Ransomware.live (2)",
+      "focus": "Live ransomware & extortion activity (latest: Global)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[Global] GLEASON, FLYNN, EMIG & McAFEE, CHARTERED (2026-12-16T14:12)",
+          "url": "https://www.ransomware.live/"
+        },
+        {
+          "source": "Ransomware.live API",
+          "title": "[BR] Aereo Leste (2026-12-16T07:14)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
       "id": "rw_aoqin",
       "name": "Aoqin (APT / Ransomware Group)",
       "category": "finance",
@@ -4571,6 +4534,50 @@
         {
           "source": "Ransomware.live API",
           "title": "[ES] Grupo Prilux (2026-12-16T00:20)",
+          "url": "https://www.ransomware.live/"
+        }
+      ],
+      "techniques": [
+        {
+          "id": "T1021",
+          "name": "Remote Services",
+          "tactic": "Lateral Movement",
+          "url": "https://attack.mitre.org/techniques/T1021/"
+        },
+        {
+          "id": "T1041",
+          "name": "Exfiltration Over C2 Channel",
+          "tactic": "Exfiltration",
+          "url": "https://attack.mitre.org/techniques/T1041/"
+        },
+        {
+          "id": "T1059.001",
+          "name": "PowerShell",
+          "tactic": "Execution",
+          "url": "https://attack.mitre.org/techniques/T1059/001/"
+        },
+        {
+          "id": "T1486",
+          "name": "Data Encrypted for Impact",
+          "tactic": "Impact",
+          "url": "https://attack.mitre.org/techniques/T1486/"
+        }
+      ]
+    },
+    {
+      "id": "rw_runsomewares",
+      "name": "RunSomeWares (APT / Ransomware Group)",
+      "category": "finance",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: US)",
+      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
+      "scenario": "c2_lateral",
+      "mentions": [
+        {
+          "source": "Ransomware.live API",
+          "title": "[US] Waverly Health Center (2026-12-16T14:26)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4832,96 +4839,70 @@
           "url": "https://attack.mitre.org/techniques/T1567/"
         }
       ]
-    },
-    {
-      "id": "rw_rhysida",
-      "name": "rhysida (APT / Ransomware Group)",
-      "category": "finance",
-      "level": "HIGH",
-      "activity_score": 76,
-      "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: BR)",
-      "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
-      "scenario": "c2_lateral",
-      "mentions": [
-        {
-          "source": "Ransomware.live API",
-          "title": "[BR] Aereo Leste (2026-12-16T07:14)",
-          "url": "https://www.ransomware.live/"
-        }
-      ],
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1041",
-          "name": "Exfiltration Over C2 Channel",
-          "tactic": "Exfiltration",
-          "url": "https://attack.mitre.org/techniques/T1041/"
-        },
-        {
-          "id": "T1059.001",
-          "name": "PowerShell",
-          "tactic": "Execution",
-          "url": "https://attack.mitre.org/techniques/T1059/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ]
-    },
-    {
-      "id": "kalir_critical_group",
-      "name": "Critical Group (Threat Actor)",
-      "category": "espionage",
-      "level": "HIGH",
-      "activity_score": 75,
-      "status_label": "Kalir Pulse Actor (1)",
-      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
-      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
-      "scenario": "c2_lateral",
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1071.001",
-          "name": "Web Protocols",
-          "tactic": "Command And Control",
-          "url": "https://attack.mitre.org/techniques/T1071/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ],
-      "mentions": [
-        {
-          "source": "Kalir Pulse Actor",
-          "title": "Actor Files — underground actors · Pulse | Pulse",
-          "url": "https://pulse.kalir.io/en/actors"
-        }
-      ]
     }
   ],
   "live_ransomware": [
+    {
+      "group": "RunSomeWares",
+      "victim": "Waverly Health Center",
+      "country": "US",
+      "date": "2026-12-16T14:26",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "rhysida",
+      "victim": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED",
+      "country": "Global",
+      "date": "2026-12-16T14:12",
+      "source": "Ransomware.live API"
+    },
     {
       "group": "Gorgona",
       "victim": "rt******ie.ru",
       "country": "Global",
       "date": "2026-12-16T08:22",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "GARGASH GROUP",
+      "country": "AE",
+      "date": "2026-12-16T13:59",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "AL SHIRAWI GROUP",
+      "country": "KW",
+      "date": "2026-12-16T13:58",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "ALI & SONS HOLDING",
+      "country": "AE",
+      "date": "2026-12-16T13:57",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "RAWABI HOLDING",
+      "country": "SA",
+      "date": "2026-12-16T13:57",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "CHALHOUB GROUP",
+      "country": "AE",
+      "date": "2026-12-16T13:56",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sanguis",
+      "victim": "EYEWA RECRUITMENT",
+      "country": "Global",
+      "date": "2026-12-16T13:56",
       "source": "Ransomware.live API"
     },
     {
@@ -5037,60 +5018,11 @@
       "source": "Ransomware.live API"
     },
     {
-      "group": "play",
-      "victim": "Assured Storm Protection",
-      "country": "US",
-      "date": "2026-12-15T20:54",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Nuso",
-      "country": "CL",
-      "date": "2026-12-15T20:53",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "Western Water",
-      "country": "GB",
-      "date": "2026-12-15T20:53",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "play",
-      "victim": "A la mode",
-      "country": "US",
-      "date": "2026-12-15T20:52",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "BrainCipher",
-      "victim": "liveops.com",
-      "country": "US",
-      "date": "2026-12-15T19:27",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "BrainCipher",
-      "victim": "meadhunt.com",
-      "country": "US",
-      "date": "2026-12-15T19:27",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "BrainCipher",
-      "victim": "nshealth.ca",
-      "country": "CA",
-      "date": "2026-12-15T19:26",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "BrainCipher",
-      "victim": "pelotongroup.com",
-      "country": "GB",
-      "date": "2026-12-15T19:25",
-      "source": "Ransomware.live API"
+      "group": "BleepingComputer",
+      "victim": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "country": "Israel",
+      "date": "Wed, 16 Dec 2026",
+      "source": "BleepingComputer"
     },
     {
       "group": "Dark Reading",
@@ -5184,52 +5116,45 @@
       "source": "Onion - AKO Ransomware (Tor)"
     },
     {
-      "group": "ONLYOFFICE (CVE-2026-142119)",
-      "victim": "Workspace",
+      "group": "Apple (CVE-2022-32793)",
+      "victim": "Multiple Products",
       "country": "Global",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     },
     {
-      "group": "Broadcom (CVE-2026-123903)",
-      "victim": "VMware vCenter Server",
+      "group": "Apple (CVE-2022-26771)",
+      "victim": "Multiple Products",
       "country": "Global",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     },
     {
-      "group": "Vite (CVE-2026-140097)",
-      "victim": "Vite",
+      "group": "Google (CVE-2024-3157)",
+      "victim": "Chromium",
       "country": "Global",
-      "date": "2026-12-11",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     },
     {
-      "group": "JetBrains (CVE-2026-136858)",
-      "victim": "TeamCity",
+      "group": "SAP (CVE-2026-120017)",
+      "victim": "NetWeaver AS ABAP and ABAP Platform",
       "country": "Global",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     },
     {
-      "group": "Fortinet (CVE-2026-147577)",
-      "victim": "FortiAnalyzer and FortiManager",
+      "group": "Vercel (CVE-2025-29927)",
+      "victim": "Next.js",
       "country": "Global",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     },
     {
-      "group": "Palo Alto Networks (CVE-2026-0342)",
-      "victim": "PAN-OS",
+      "group": "Claris (CVE-2026-86934)",
+      "victim": "FileMaker Server",
       "country": "Global",
-      "date": "2026-12-10",
-      "source": "CISA KEV"
-    },
-    {
-      "group": "Microsoft (CVE-2026-105519)",
-      "victim": "Windows",
-      "country": "Global",
-      "date": "2026-12-10",
+      "date": "2026-12-16",
       "source": "CISA KEV"
     }
   ]
