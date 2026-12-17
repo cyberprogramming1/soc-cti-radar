@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 03:37 (+04)",
+  "updated_at": "2026-12-17 07:43 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -773,6 +773,18 @@
     {
       "source": "BleepingComputer",
       "category": "darkweb_cti",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [
+        "United States"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "date": "Wed, 16 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
@@ -798,16 +810,6 @@
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "date": "Wed, 16 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "global_cyber",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
       "date": "Wed, 16 Dec 2026"
     },
     {
@@ -1265,7 +1267,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Acto",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs Act",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1275,7 +1277,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs Actors Brief E",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1285,7 +1287,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs ",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1295,7 +1297,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs A",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1305,7 +1307,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs Actors Brief E",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1315,7 +1317,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 97 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 211.0 + 134 LEAK VOL 1.2 M 0 KEV PULSE 7 -36 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom 2027 da",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 110 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 238.0 + 113 LEAK VOL 1.2 M 0 KEV PULSE 3 -40 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom 2027 d",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1335,7 +1337,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 7 + 8 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 5 + 3 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1588,9 +1590,9 @@
     {
       "source": "DarknetList",
       "category": "darkweb_cti",
-      "title": "DarknetList — Source reachability note (The read operation timed out).",
-      "summary": "Source reachability note (The read operation timed out).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Darknet Markets List - DarkWeb Directory",
+      "summary": "Darknet Markets List - DarkWeb Directory Skip to content December 17, 2026 Darknet Markets List – DarkWeb Directory Best Darknet Markets List: The best drugs from the top rated vendors in the dark web! Only trusted Marke",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://darknetlist.info/",
       "date": "2026-12-17"
@@ -1618,8 +1620,8 @@
     {
       "source": "Onion - Dread #1 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #1 (Tor)",
-      "summary": "Fetched data from Onion - Dread #1 (Tor).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port nginx",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
@@ -1992,8 +1994,8 @@
     {
       "source": "Onion - Conti News (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Conti News (Tor)",
+      "summary": "Fetched data from Onion - Conti News (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://continewsnv5otx5kaoje7krkto2qbu3gtqef22mnr7eaxw3y6ncz3ad.onion.ly/",
@@ -2002,8 +2004,8 @@
     {
       "source": "Onion - Hive Leaks (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Hive Leaks (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Hive Leaks (Tor)",
+      "summary": "Fetched data from Onion - Hive Leaks (Tor).",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "http://hiveleakdbtnp76ulyhi52eag6c6tyc3xw7ez7iqy6wc34gd2nekazyd.onion.ly/",
@@ -2012,8 +2014,8 @@
     {
       "source": "Onion - LockBit 2.0 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - LockBit 2.0 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - LockBit 2.0 (Tor)",
+      "summary": "Fetched data from Onion - LockBit 2.0 (Tor).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://lockbitapt6vx57t3eeqjofwgcglmutr3a35nygvokja5uuccip4ykyd.onion.ly/",
@@ -2022,8 +2024,8 @@
     {
       "source": "Onion - Cuba Ransomware (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Cuba Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Cuba Ransomware (Tor)",
+      "summary": "Fetched data from Onion - Cuba Ransomware (Tor).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion.ly/",
@@ -2032,8 +2034,8 @@
     {
       "source": "Onion - REvil (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - REvil (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - REvil (Tor)",
+      "summary": "Fetched data from Onion - REvil (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://dnpscnbaix6nkwvystl3yxglz7nteicqrou3t75tpcc5532cztc46qyd.onion.ly/",
@@ -4329,32 +4331,32 @@
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] transova.com (2026-12-16T19:28)",
+          "title": "[US] kmkconsultinginc.com (2026-12-16T23:29)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[MX] tutera.com (2026-12-16T19:28)",
+          "title": "[FI] kolster.fi (2026-12-16T23:29)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[US] upwardhealth.com (2026-12-16T19:27)",
+          "title": "[US] legacyhealthllc.com (2026-12-16T23:29)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[US] urologyaustin.com (2026-12-16T19:27)",
+          "title": "[AU] legalaid.nsw.gov.au (2026-12-16T23:28)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[DE] vocovision.com (2026-12-16T19:26)",
+          "title": "[GR] liakaslaw.com (2026-12-16T23:28)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[GB] vwv.co.uk (2026-12-16T19:26)",
+          "title": "[US] lifespacecommunities.com (2026-12-16T23:27)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4398,44 +4400,19 @@
       ]
     },
     {
-      "id": "rw_n0n",
-      "name": "N0n (APT / Ransomware Group)",
+      "id": "rw_rhysida",
+      "name": "rhysida (APT / Ransomware Group)",
       "category": "finance",
-      "level": "CRITICAL",
-      "activity_score": 98,
-      "status_label": "Ransomware.live (7)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
+      "level": "HIGH",
+      "activity_score": 76,
+      "status_label": "Ransomware.live (1)",
+      "focus": "Live ransomware & extortion activity (latest: BR)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] Company #404 (2026-12-16T18:08)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[CA] Company #403 (2026-12-16T18:07)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Company #402 (2026-12-16T18:06)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[FR] Company #401 (2026-12-16T18:06)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Company #400 (2026-12-16T18:05)",
-          "url": "https://www.ransomware.live/"
-        },
-        {
-          "source": "Ransomware.live API",
-          "title": "[US] Company #399 (2026-12-16T18:05)",
+          "title": "[BR] Braip (2026-12-16T21:09)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4470,177 +4447,177 @@
   "live_ransomware": [
     {
       "group": "2027 Dataleaks",
-      "victim": "transova.com",
+      "victim": "kmkconsultinginc.com",
       "country": "US",
-      "date": "2026-12-16T19:28",
+      "date": "2026-12-16T23:29",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "tutera.com",
+      "victim": "kolster.fi",
+      "country": "FI",
+      "date": "2026-12-16T23:29",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "legacyhealthllc.com",
+      "country": "US",
+      "date": "2026-12-16T23:29",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "legalaid.nsw.gov.au",
+      "country": "AU",
+      "date": "2026-12-16T23:28",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "liakaslaw.com",
+      "country": "GR",
+      "date": "2026-12-16T23:28",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "lifespacecommunities.com",
+      "country": "US",
+      "date": "2026-12-16T23:27",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "majesticcare.com",
+      "country": "US",
+      "date": "2026-12-16T23:27",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "manniksmithgroup.com",
+      "country": "GB",
+      "date": "2026-12-16T23:26",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "marylandattorneygeneral.gov",
+      "country": "US",
+      "date": "2026-12-16T23:26",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "metrofin.com.au",
+      "country": "AU",
+      "date": "2026-12-16T23:26",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "miorthosurgeons.com",
+      "country": "Global",
+      "date": "2026-12-16T23:25",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "muh.org.au",
+      "country": "AU",
+      "date": "2026-12-16T23:25",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "nayax.com",
+      "country": "IL",
+      "date": "2026-12-16T23:24",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "nshorehc.com",
+      "country": "US",
+      "date": "2026-12-16T23:24",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "pageexecutive.com",
+      "country": "GB",
+      "date": "2026-12-16T23:24",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "parkhill.com",
+      "country": "US",
+      "date": "2026-12-16T23:23",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "patria.com",
       "country": "MX",
-      "date": "2026-12-16T19:28",
+      "date": "2026-12-16T23:23",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "upwardhealth.com",
+      "victim": "ramboll.com",
+      "country": "DK",
+      "date": "2026-12-16T23:23",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "2027 Dataleaks",
+      "victim": "rouse.com",
       "country": "US",
-      "date": "2026-12-16T19:27",
+      "date": "2026-12-16T23:22",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "urologyaustin.com",
+      "victim": "rwkgoodman.com",
       "country": "US",
-      "date": "2026-12-16T19:27",
+      "date": "2026-12-16T23:22",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "vocovision.com",
-      "country": "DE",
-      "date": "2026-12-16T19:26",
+      "victim": "schellman.com",
+      "country": "US",
+      "date": "2026-12-16T23:21",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "vwv.co.uk",
+      "victim": "slatergordon.co.uk",
       "country": "GB",
-      "date": "2026-12-16T19:26",
+      "date": "2026-12-16T23:21",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "warrigal.com.au",
-      "country": "AU",
-      "date": "2026-12-16T19:25",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "wilhitelawfirm.com",
+      "victim": "stmarysmaine.com",
       "country": "US",
-      "date": "2026-12-16T19:24",
+      "date": "2026-12-16T23:20",
       "source": "Ransomware.live API"
     },
     {
       "group": "2027 Dataleaks",
-      "victim": "wrksolutions.com",
+      "victim": "tailoredmanagement.com",
       "country": "US",
-      "date": "2026-12-16T19:24",
+      "date": "2026-12-16T23:20",
       "source": "Ransomware.live API"
     },
     {
-      "group": "2027 Dataleaks",
-      "victim": "geldards.com",
-      "country": "GB",
-      "date": "2026-12-16T19:23",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "hcrlaw.com",
-      "country": "GB",
-      "date": "2026-12-16T19:23",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "hearing.com.au",
-      "country": "AU",
-      "date": "2026-12-16T19:22",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "hglaw.com",
-      "country": "US",
-      "date": "2026-12-16T19:22",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "hilgerslaw.com",
-      "country": "US",
-      "date": "2026-12-16T19:22",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "howardkennedy.com",
-      "country": "GB",
-      "date": "2026-12-16T19:21",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "infinityrehab.com",
-      "country": "AE",
-      "date": "2026-12-16T19:21",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "inspyrsolutions.com",
-      "country": "US",
-      "date": "2026-12-16T19:20",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "2027 Dataleaks",
-      "victim": "intersolutions.com",
-      "country": "US",
-      "date": "2026-12-16T19:20",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #404",
-      "country": "US",
-      "date": "2026-12-16T18:08",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #403",
-      "country": "CA",
-      "date": "2026-12-16T18:07",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #402",
-      "country": "US",
-      "date": "2026-12-16T18:06",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #401",
-      "country": "FR",
-      "date": "2026-12-16T18:06",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #400",
-      "country": "US",
-      "date": "2026-12-16T18:05",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #399",
-      "country": "US",
-      "date": "2026-12-16T18:05",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #398",
-      "country": "US",
-      "date": "2026-12-16T18:04",
+      "group": "rhysida",
+      "victim": "Braip",
+      "country": "BR",
+      "date": "2026-12-16T21:09",
       "source": "Ransomware.live API"
     },
     {
@@ -4729,7 +4706,7 @@
     },
     {
       "group": "Onion - Cuba Ransomware (Tor)",
-      "victim": "Onion - Cuba Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "victim": "Onion - Cuba Ransomware (Tor)",
       "country": "Global",
       "date": "2026-12-17",
       "source": "Onion - Cuba Ransomware (Tor)"
