@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:46 (+04)",
+  "updated_at": "2026-12-19 18:47 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -1267,7 +1267,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actor",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actor",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1277,7 +1277,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1287,7 +1287,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs A",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs A",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1297,7 +1297,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Ac",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1307,7 +1307,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1317,7 +1317,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 13 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 27.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom falcon r",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 12 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 26.0 -70 LEAK VOL 800 k 0 KEV PULSE 37 + 37 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom falcon r",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1337,7 +1337,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 5 + 3 = Login Don't have an account? Create account secretline.top | © 2026",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 4 + 3 = Login Don't have an account? Create account secretline.top | © 2026",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1396,9 +1396,9 @@
     {
       "source": "Triage Sandbox",
       "category": "darkweb_cti",
-      "title": "Triage Sandbox — Source reachability note (The read operation timed out).",
-      "summary": "Source reachability note (The read operation timed out).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "acreed | b8d179cca6fe61ae175cc8c2f4377d1c249c24a73dc616358267f02d23d61776 | Triage™",
+      "summary": "acreed | b8d179cca6fe61ae175cc8c2f4377d1c249c24a73dc616358267f02d23d61776 | Triage™ Login Reports Overview overview 10 Static static 10 2026-03-05...at.exe windows10-2004-x64 7 2026-03-05...at.exe windows11-21h2-x64 7 Do",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://tria.ge/260305-d6x8rsc15x",
       "date": "2026-12-19"
@@ -1760,8 +1760,8 @@
     {
       "source": "Onion - The Guardian (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - The Guardian (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "fc 400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port openresty 0",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.guardian2zotagl6tmjucg3lrhxdk4dw3lhbqnkvvkywawy3oqfoprid.onion/",
@@ -1984,8 +1984,8 @@
     {
       "source": "Onion - Conti (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Conti (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://htcltkjqoitnez5slo7fvhiou5lbno5bwczu7il2hmfpkowwdpj3q2yd.onion",
@@ -1994,8 +1994,8 @@
     {
       "source": "Onion - Conti News (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Conti News (Tor)",
+      "summary": "Fetched data from Onion - Conti News (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://continewsnv5otx5kaoje7krkto2qbu3gtqef22mnr7eaxw3y6ncz3ad.onion.ly/",
@@ -2084,8 +2084,8 @@
     {
       "source": "Onion - DoppelPaymer (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - DoppelPaymer (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - DoppelPaymer (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://hpoo4dosa3x4ognfxpqcrjwnsigvslm7kv6hvmhh2yqczaxy3j6qnwad.onion",
@@ -2104,8 +2104,8 @@
     {
       "source": "Onion - AKO Ransomware (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - AKO Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - AKO Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://37rckgo66iydpvgpwve7b2el5q2zhjw4tv4lmyewufnpx4lhkekxkoqd.onion",
@@ -2577,6 +2577,50 @@
     }
   ],
   "iocs": [
+    {
+      "type": "hash",
+      "value": "b8d179cca6fe61ae175cc8c2f4377d1c249c24a73dc616358267f02d23d61776",
+      "origin": "[Triage Sandbox] acreed | b8d179cca6fe61ae175cc8c2f4377d1c249c24a73dc616358267f02d23d61",
+      "level": "CRITICAL",
+      "score": 90,
+      "reasons": [
+        "VirusTotal (+60)",
+        "OTX (+20)"
+      ],
+      "source_results": [
+        "URLhaus: clean / not listed",
+        "VirusTotal: 52 malicious, 0 suspicious (+60)",
+        "AbuseIPDB: IP only",
+        "OTX: 4 threat pulses (+20)",
+        "Shodan: IP only"
+      ],
+      "verdict": "CRITICAL — Confirmed malicious/high-risk activity across CTI sources. Block & investigate immediately.",
+      "checks": {
+        "urlhaus": {
+          "score_add": 0,
+          "result": "URLhaus: clean / not listed"
+        },
+        "virustotal": {
+          "malicious": 52,
+          "suspicious": 0,
+          "score_add": 60,
+          "result": "VirusTotal: 52 malicious, 0 suspicious (+60)"
+        },
+        "abuseipdb": {
+          "score_add": 0,
+          "result": "AbuseIPDB: IP only"
+        },
+        "otx": {
+          "pulses": 4,
+          "score_add": 20,
+          "result": "OTX: 4 threat pulses (+20)"
+        },
+        "shodan": {
+          "score_add": 0,
+          "result": "Shodan: IP only"
+        }
+      }
+    },
     {
       "type": "cve",
       "value": "CVE-2026-146857",
@@ -5023,7 +5067,7 @@
     },
     {
       "group": "Onion - AKO Ransomware (Tor)",
-      "victim": "Onion - AKO Ransomware (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "victim": "Onion - AKO Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
       "country": "Global",
       "date": "2026-12-19",
       "source": "Onion - AKO Ransomware (Tor)"
