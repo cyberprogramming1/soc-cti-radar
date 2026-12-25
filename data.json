@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 16:45 (+04)",
+  "updated_at": "2026-12-25 19:25 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -773,6 +773,16 @@
     {
       "source": "BleepingComputer",
       "category": "darkweb_cti",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "date": "Fri, 25 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "darkweb_cti",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
@@ -800,16 +810,6 @@
       "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
       "countries": [],
       "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "date": "Thu, 24 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "darkweb_cti",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "date": "Thu, 24 Dec 2026"
     },
     {
@@ -1268,7 +1268,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs Actor",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs Actor",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1278,7 +1278,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1288,7 +1288,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs A",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs A",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1298,7 +1298,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs Ac",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1308,7 +1308,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs Actors Brief ES ",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1318,7 +1318,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 27 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 56.0 -31 LEAK VOL 8.7 M + 1 KEV PULSE 6 -50 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom emperado",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 23 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 48.0 -40 LEAK VOL 8.7 M + 1 KEV PULSE 6 -62 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom thecabal",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1327,9 +1327,9 @@
     {
       "source": "X LeakFarsi",
       "category": "darkweb_cti",
-      "title": "X LeakFarsi — Source reachability note (HTTP Error 403: Forbidden).",
-      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "X",
+      "summary": "X JavaScript is not available. We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in ou",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://x.com/leakfarsi",
       "date": "2026-12-25"
@@ -1338,7 +1338,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 3 + 8 = Login Don't have an account? Create account secretline.top | © 2026 Mega New Year discounts 150$ LifeTime",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 6 + 2 = Login Don't have an account? Create account secretline.top | © 2026 Mega New Year discounts 150$ LifeTime",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1367,9 +1367,9 @@
     {
       "source": "Patched.to Leaks",
       "category": "darkweb_cti",
-      "title": "Patched.to Leaks — Source reachability note (HTTP Error 403: Forbidden).",
-      "summary": "Source reachability note (HTTP Error 403: Forbidden).",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Other Leaks - Patched.to",
+      "summary": "Other Leaks - Patched.to ALERT! Click here to register with a few steps and explore all our cool stuff we have to offer! Home Upgrade Credits Auth Search Vouches Awards Telegram Extras Features Changelogs M.o.t.M Help Lo",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
       "url": "https://patched.to/Forum-other-leaks",
       "date": "2026-12-25"
@@ -1621,8 +1621,8 @@
     {
       "source": "Onion - Dread #1 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #1 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port nginx",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
@@ -1631,8 +1631,8 @@
     {
       "source": "Onion - Dread #2 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #2 (Tor)",
-      "summary": "Fetched data from Onion - Dread #2 (Tor).",
+      "title": "Onion - Dread #2 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytognbh7m5nlmqsogzzlxjy75iuxkulewbhxcorupbqahact2yd.onion/",
@@ -1711,9 +1711,9 @@
     {
       "source": "Hackread - Anonymous",
       "category": "darkweb_cti",
-      "title": "Anonymous - Hackread - Cybersecurity News, Data Breaches, AI and More",
-      "summary": "Anonymous - Hackread - Cybersecurity News, Data Breaches, AI and More Hacking News Leaks WikiLeaks Anonymous Technology Android Apple Google Microsoft Samsung 3D How To Artificial Intelligence Machine Learning Cyber Crim",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "title": "One moment, please...",
+      "summary": "One moment, please... Loader Please wait while your request is being verified...",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/anonymous/",
       "date": "2026-12-25"
@@ -1721,9 +1721,9 @@
     {
       "source": "Hackread - Leaks Affairs",
       "category": "darkweb_cti",
-      "title": "Leaks - Hackread - Cybersecurity News, Data Breaches, AI and More",
-      "summary": "Leaks - Hackread - Cybersecurity News, Data Breaches, AI and More Hacking News Leaks WikiLeaks Anonymous Technology Android Apple Google Microsoft Samsung 3D How To Artificial Intelligence Machine Learning Cyber Crime Ph",
-      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "title": "One moment, please...",
+      "summary": "One moment, please... Loader Please wait while your request is being verified...",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://hackread.com/category/data-breaches/hacking-news/leaks-affairs/",
       "date": "2026-12-25"
@@ -1995,8 +1995,8 @@
     {
       "source": "Onion - Conti News (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Conti News (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Conti News (Tor)",
+      "summary": "Fetched data from Onion - Conti News (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://continewsnv5otx5kaoje7krkto2qbu3gtqef22mnr7eaxw3y6ncz3ad.onion.ly/",
@@ -2015,8 +2015,8 @@
     {
       "source": "Onion - LockBit 2.0 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - LockBit 2.0 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - LockBit 2.0 (Tor)",
+      "summary": "Fetched data from Onion - LockBit 2.0 (Tor).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://lockbitapt6vx57t3eeqjofwgcglmutr3a35nygvokja5uuccip4ykyd.onion.ly/",
@@ -2025,8 +2025,8 @@
     {
       "source": "Onion - Cuba Ransomware (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Cuba Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Cuba Ransomware (Tor)",
+      "summary": "Fetched data from Onion - Cuba Ransomware (Tor).",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion.ly/",
@@ -2385,8 +2385,8 @@
     {
       "source": "Onion - BBC Azeri (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - BBC Azeri (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "fc 400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port openresty 0",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.bbcweb3hytmzhn5d532owbu6oqadra5z3ar726vq5kgwwn6aucdccrad.onion/azeri",
@@ -4938,44 +4938,6 @@
           "url": "https://pulse.kalir.io/en/actors"
         }
       ]
-    },
-    {
-      "id": "kalir_alplain_group",
-      "name": "Alplain Group (Threat Actor)",
-      "category": "espionage",
-      "level": "HIGH",
-      "activity_score": 75,
-      "status_label": "Kalir Pulse Actor (1)",
-      "focus": "Actor intel from Kalir Pulse Actor: Actor Files — underground actors · Pulse | Pulse",
-      "mitigation": "Hunt related infrastructure, anomalous authentication & lateral movement across monitored assets.",
-      "scenario": "c2_lateral",
-      "techniques": [
-        {
-          "id": "T1021",
-          "name": "Remote Services",
-          "tactic": "Lateral Movement",
-          "url": "https://attack.mitre.org/techniques/T1021/"
-        },
-        {
-          "id": "T1071.001",
-          "name": "Web Protocols",
-          "tactic": "Command And Control",
-          "url": "https://attack.mitre.org/techniques/T1071/001/"
-        },
-        {
-          "id": "T1486",
-          "name": "Data Encrypted for Impact",
-          "tactic": "Impact",
-          "url": "https://attack.mitre.org/techniques/T1486/"
-        }
-      ],
-      "mentions": [
-        {
-          "source": "Kalir Pulse Actor",
-          "title": "Actor Files — underground actors · Pulse | Pulse",
-          "url": "https://pulse.kalir.io/en/actors"
-        }
-      ]
     }
   ],
   "live_ransomware": [
@@ -5233,7 +5195,7 @@
     },
     {
       "group": "Onion - Cuba Ransomware (Tor)",
-      "victim": "Onion - Cuba Ransomware (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "victim": "Onion - Cuba Ransomware (Tor)",
       "country": "Global",
       "date": "2026-12-25",
       "source": "Onion - Cuba Ransomware (Tor)"
