@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:56 (+04)",
+  "updated_at": "2026-12-30 17:17 (+04)",
   "sources": [
     {
       "name": "The Hacker News RSS",
@@ -731,6 +731,36 @@
     {
       "source": "The Hacker News RSS",
       "category": "darkweb_cti",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware ca",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "date": "Wed, 30 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "darkweb_cti",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late Dece",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "date": "Wed, 30 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "darkweb_cti",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citin",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "date": "Wed, 30 Dec 2026"
+    },
+    {
+      "source": "The Hacker News RSS",
+      "category": "darkweb_cti",
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, th",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
@@ -739,118 +769,84 @@
       "date": "Wed, 30 Dec 2026"
     },
     {
-      "source": "The Hacker News RSS",
-      "category": "darkweb_cti",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December ",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
+      "source": "BleepingComputer",
       "category": "global_cyber",
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelli",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "source": "The Hacker News RSS",
-      "category": "global_cyber",
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admi",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [
-        "Germany"
-      ],
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "darkweb_cti",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "date": "Tue, 29 Dec 2026"
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "BleepingComputer",
       "category": "global_cyber",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "source": "BleepingComputer",
-      "category": "global_cyber",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "date": "Tue, 29 Dec 2026"
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "BleepingComputer",
+      "category": "global_cyber",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "date": "Wed, 30 Dec 2026"
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "global_cyber",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external acce",
+      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
+      "countries": [],
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "date": "Wed, 30 Dec 2026"
+    },
+    {
+      "source": "SecurityWeek",
       "category": "darkweb_cti",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
       "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "date": "Tue, 29 Dec 2026"
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "SecurityWeek",
       "category": "global_cyber",
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
       "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
       "countries": [],
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "date": "Tue, 29 Dec 2026"
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "SecurityWeek",
       "category": "global_cyber",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "impact": "General cyber threat intel: review relevance to perimeter, cloud/identity controls and active detection rules.",
-      "countries": [
-        "United Kingdom"
-      ],
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "date": "Tue, 29 Dec 2026"
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "countries": [],
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "SecurityWeek",
       "category": "darkweb_cti",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "impact": "Identity & data exposure impact: leaked credentials/tokens/data — audit exposed accounts, reset secrets & revoke active sessions.",
       "countries": [],
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "date": "Tue, 29 Dec 2026"
-    },
-    {
-      "source": "SecurityWeek",
-      "category": "global_cyber",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
-      "countries": [],
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "date": "Tue, 29 Dec 2026"
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "date": "Wed, 30 Dec 2026"
     },
     {
       "source": "Dark Reading",
@@ -1270,7 +1266,7 @@
       "source": "Kalir Pulse Brief",
       "category": "darkweb_cti",
       "title": "Kalir Brief — underground intelligence feed · Pulse | Pulse",
-      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Act",
+      "summary": "Kalir Brief — underground intelligence feed · Pulse | Pulse PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actor",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/brief",
@@ -1280,7 +1276,7 @@
       "source": "Kalir Pulse Actor",
       "category": "darkweb_cti",
       "title": "Actor Files — underground actors · Pulse | Pulse",
-      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief E",
+      "summary": "Actor Files — underground actors · Pulse | Pulse PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/actors",
@@ -1290,7 +1286,7 @@
       "source": "Kalir Pulse CVE",
       "category": "darkweb_cti",
       "title": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse",
-      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs",
+      "summary": "CVE Watch — today's exploitable vulnerabilities · Pulse | Pulse PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs A",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/cves",
@@ -1300,7 +1296,7 @@
       "source": "Kalir Pulse Ransomware",
       "category": "darkweb_cti",
       "title": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse",
-      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs ",
+      "summary": "Ransomware Wing — victims, groups and patterns · Pulse | Pulse PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Ac",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/ransomware",
@@ -1310,7 +1306,7 @@
       "source": "Kalir Pulse Wire",
       "category": "darkweb_cti",
       "title": "The Wire — live underground feed · Pulse | Pulse",
-      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief E",
+      "summary": "The Wire — live underground feed · Pulse | Pulse PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES ",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/wire",
@@ -1320,7 +1316,7 @@
       "source": "Kalir Pulse",
       "category": "darkweb_cti",
       "title": "Pulse — Underground Intel",
-      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 52 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 102.0 + 168 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom m3rx r",
+      "summary": "Pulse — Underground Intel PULSE Underground Intel LIVE 39 signals / 24h Search CTRL K Search CTRL K RANSOM IDX 76.0 + 23 LEAK VOL 5.9 M 0 KEV PULSE 7 + 75 Home Wire Ransomware CVEs Actors Brief ES PT FEED ransom exodus r",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
       "countries": [],
       "url": "https://pulse.kalir.io/en/",
@@ -1340,7 +1336,7 @@
       "source": "SecretLine",
       "category": "darkweb_cti",
       "title": "Login - secretline.top",
-      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 2 + 6 = Login Don't have an account? Create account secretline.top | © 2026 Mega New Year discounts 150$ LifeTime",
+      "summary": "Login - secretline.top SYNCING... >_ secretline.top Files Login Username Password Captcha 4 + 3 = Login Don't have an account? Create account secretline.top | © 2026 Mega New Year discounts 150$ LifeTime",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://secretline.top/",
@@ -1623,8 +1619,8 @@
     {
       "source": "Onion - Dread #1 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #1 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Dread #1 (Tor)",
+      "summary": "Fetched data from Onion - Dread #1 (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
@@ -1633,8 +1629,8 @@
     {
       "source": "Onion - Dread #2 (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Dread #2 (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "Onion - Dread #2 (Tor)",
+      "summary": "Fetched data from Onion - Dread #2 (Tor).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://dreadytognbh7m5nlmqsogzzlxjy75iuxkulewbhxcorupbqahact2yd.onion/",
@@ -1683,10 +1679,12 @@
     {
       "source": "Onion - LockBit (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - LockBit (Tor)",
-      "summary": "88c Predis\\Response\\ServerException Object ( [message:protected] => MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, bec",
+      "title": "LockBit BLOG",
+      "summary": "1e38 LockBit BLOG 2000 Twitter How To Buy Bitcoin Contact us Press about us Affiliate Rules Mirrors new blog domain lockbit 5.0 0 D 0 H 0 M 0 S published New secure blog domain, with a multi-layered protection system aga",
       "impact": "High operational & business impact: potential encryption/downtime or data extortion — check backups, EDR isolation & lateral paths.",
-      "countries": [],
+      "countries": [
+        "United States"
+      ],
       "url": "http://lockbit3753ekiocyo5epmpy6klmejchjtzddoekjlnt6mu3qh4de2id.onion/",
       "date": "2026-12-30"
     },
@@ -1763,8 +1761,8 @@
     {
       "source": "Onion - The Guardian (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - The Guardian (Tor) — Tor SOCKS5 not active/reachable (timed out).",
-      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "title": "400 The plain HTTP request was sent to HTTPS port",
+      "summary": "fc 400 The plain HTTP request was sent to HTTPS port 400 Bad Request The plain HTTP request was sent to HTTPS port openresty 0",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "https://www.guardian2zotagl6tmjucg3lrhxdk4dw3lhbqnkvvkywawy3oqfoprid.onion/",
@@ -1897,8 +1895,8 @@
     {
       "source": "Onion - CNN (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - CNN (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - CNN (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://qmifwf762qftydprw2adbg7hs2mkunac5xrz3cb5busaflji3rja5lid.onion",
@@ -1927,9 +1925,9 @@
     {
       "source": "Onion - Globe and Mail (Tor)",
       "category": "darkweb_cti",
-      "title": "Welcome | SecureDrop | Protecting Journalists and Sources",
-      "summary": "Welcome | SecureDrop | Protecting Journalists and Sources Your Tor Browser's Security Level is too low. Use the button in your browser’s toolbar to change it. How to change your security level Click the in the toolbar ab",
-      "impact": "High exposure risk: active exploitation/vulnerability signal — verify affected assets, apply patches & hunt suspicious child processes.",
+      "title": "Onion - Globe and Mail (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
+      "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://a4zum5ydurvljrohxqp2rjjal5kro4ge2q2qizuonf2jubkhcr627gad.onion",
       "date": "2026-12-30"
@@ -2147,8 +2145,8 @@
     {
       "source": "Onion - Netwalker (Tor)",
       "category": "darkweb_cti",
-      "title": "Onion - Netwalker (Tor) — Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
-      "summary": "Tor SOCKS5 not active/reachable (SOCKS5 connect to onion failed).",
+      "title": "Onion - Netwalker (Tor) — Tor SOCKS5 not active/reachable (timed out).",
+      "summary": "Tor SOCKS5 not active/reachable (timed out).",
       "impact": "Threat actor / underground intel signal: monitor for targeted extortion, leak mentions or related infrastructure.",
       "countries": [],
       "url": "http://rnfdsgm6wb6j6su5txkekw4u4y47kp2eatvu7d6xhyn5cs4lt4pdrqqd.onion/blog",
@@ -2591,7 +2589,7 @@
         "OTX (+20)"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 52 malicious, 0 suspicious (+60)",
         "AbuseIPDB: IP only",
         "OTX: 4 threat pulses (+20)",
@@ -2601,7 +2599,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 52,
@@ -2617,47 +2615,6 @@
           "pulses": 4,
           "score_add": 20,
           "result": "OTX: 4 threat pulses (+20)"
-        },
-        "shodan": {
-          "score_add": 0,
-          "result": "Shodan: IP only"
-        }
-      }
-    },
-    {
-      "type": "cve",
-      "value": "CVE-2026-81735",
-      "origin": "[BleepingComputer] Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "level": "HIGH",
-      "score": 65,
-      "reasons": [
-        "CISA KEV (+55)"
-      ],
-      "source_results": [
-        "URLhaus: clean / not listed",
-        "VirusTotal: N/A for CVE",
-        "AbuseIPDB: IP only",
-        "OTX: N/A for CVE",
-        "Shodan: IP only",
-        "CISA KEV: Known exploited vulnerability (+55)"
-      ],
-      "verdict": "HIGH — Elevated threat/exploitation signal. Hunt across logs, sessions & endpoints.",
-      "checks": {
-        "urlhaus": {
-          "score_add": 0,
-          "result": "URLhaus: clean / not listed"
-        },
-        "virustotal": {
-          "score_add": 0,
-          "result": "VirusTotal: N/A for CVE"
-        },
-        "abuseipdb": {
-          "score_add": 0,
-          "result": "AbuseIPDB: IP only"
-        },
-        "otx": {
-          "score_add": 0,
-          "result": "OTX: N/A for CVE"
         },
         "shodan": {
           "score_add": 0,
@@ -3290,7 +3247,7 @@
         "OTX (+35)"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 36 threat pulses (+35)",
@@ -3300,7 +3257,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3333,7 +3290,7 @@
         "OTX (+35)"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 50 threat pulses (+35)",
@@ -3343,7 +3300,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3419,7 +3376,7 @@
         "OTX (+5)"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 1 threat pulses (+5)",
@@ -3429,7 +3386,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3462,7 +3419,7 @@
         "OTX (+5)"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 1 threat pulses (+5)",
@@ -3472,7 +3429,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3505,7 +3462,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3515,7 +3472,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3545,7 +3502,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3555,7 +3512,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3585,7 +3542,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 0 threat pulses (+0)",
@@ -3595,7 +3552,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3628,7 +3585,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3638,7 +3595,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3668,7 +3625,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 0 threat pulses (+0)",
@@ -3678,7 +3635,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3711,7 +3668,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3721,7 +3678,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3751,7 +3708,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 0 threat pulses (+0)",
@@ -3761,7 +3718,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3794,7 +3751,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3804,7 +3761,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3834,7 +3791,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: 0 malicious, 0 suspicious (+0)",
         "AbuseIPDB: IP only",
         "OTX: 0 threat pulses (+0)",
@@ -3844,7 +3801,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "malicious": 0,
@@ -3877,7 +3834,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3887,7 +3844,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -3917,7 +3874,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -3927,7 +3884,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -4083,7 +4040,7 @@
         "Base score only"
       ],
       "source_results": [
-        "URLhaus: no hit / error",
+        "URLhaus: clean / not listed",
         "VirusTotal: N/A for CVE",
         "AbuseIPDB: IP only",
         "OTX: N/A for CVE",
@@ -4093,7 +4050,7 @@
       "checks": {
         "urlhaus": {
           "score_add": 0,
-          "result": "URLhaus: no hit / error"
+          "result": "URLhaus: clean / not listed"
         },
         "virustotal": {
           "score_add": 0,
@@ -4320,27 +4277,27 @@
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] Company #437 (2026-12-29T10:55)",
+          "title": "[US] Blue Cross and Blue Shield of Illinois (2026-12-30T03:25)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[IN] Company #436 (2026-12-29T08:24)",
+          "title": "[US] Blue Cross Blue Shield of Arizona (2026-12-30T00:25)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[FR] Company #435 (2026-12-29T07:26)",
+          "title": "[US] Blue Cross and Blue Shield of Texas (2026-12-30T00:25)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[CZ] Company #434 (2026-12-29T07:25)",
+          "title": "[US] Blue Cross Blue Shield of Oklahoma (2026-12-30T00:24)",
           "url": "https://www.ransomware.live/"
         },
         {
           "source": "Ransomware.live API",
-          "title": "[GR] Company #433 (2026-12-29T07:25)",
+          "title": "[US] Blue Cross and Blue Shield of Montana (2026-12-30T00:24)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4536,19 +4493,19 @@
       ]
     },
     {
-      "id": "rw_falcon",
-      "name": "Falcon (APT / Ransomware Group)",
+      "id": "rw_exodus",
+      "name": "Exodus (APT / Ransomware Group)",
       "category": "finance",
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: US)",
+      "focus": "Live ransomware & extortion activity (latest: MX)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[US] Chewy, Inc (2026-12-29T08:22)",
+          "title": "[MX] Softok2 (2026-12-30T07:53)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4712,19 +4669,19 @@
       ]
     },
     {
-      "id": "rw_syntax",
-      "name": "Syntax (APT / Ransomware Group)",
+      "id": "rw_sub_rosa",
+      "name": "Sub-Rosa (APT / Ransomware Group)",
       "category": "finance",
       "level": "HIGH",
       "activity_score": 76,
       "status_label": "Ransomware.live (1)",
-      "focus": "Live ransomware & extortion activity (latest: AU)",
+      "focus": "Live ransomware & extortion activity (latest: Global)",
       "mitigation": "Verify offline/immutable backups, hunt lateral movement (SMB/RDP/WinRM) & monitor outbound data transfer.",
       "scenario": "c2_lateral",
       "mentions": [
         {
           "source": "Ransomware.live API",
-          "title": "[AU] QuickFee (2026-12-29T10:59)",
+          "title": "[Global] S___ L__ (2026-12-30T02:45)",
           "url": "https://www.ransomware.live/"
         }
       ],
@@ -4845,6 +4802,55 @@
     }
   ],
   "live_ransomware": [
+    {
+      "group": "N0n",
+      "victim": "Blue Cross and Blue Shield of Illinois",
+      "country": "US",
+      "date": "2026-12-30T03:25",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Sub-Rosa",
+      "victim": "S___ L__",
+      "country": "Global",
+      "date": "2026-12-30T02:45",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Blue Cross Blue Shield of Arizona",
+      "country": "US",
+      "date": "2026-12-30T00:25",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Blue Cross and Blue Shield of Texas",
+      "country": "US",
+      "date": "2026-12-30T00:25",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Blue Cross Blue Shield of Oklahoma",
+      "country": "US",
+      "date": "2026-12-30T00:24",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "N0n",
+      "victim": "Blue Cross and Blue Shield of Montana",
+      "country": "US",
+      "date": "2026-12-30T00:24",
+      "source": "Ransomware.live API"
+    },
+    {
+      "group": "Exodus",
+      "victim": "Softok2",
+      "country": "MX",
+      "date": "2026-12-30T07:53",
+      "source": "Ransomware.live API"
+    },
     {
       "group": "2027 Dataleaks",
       "victim": "mccabes.com",
@@ -4969,55 +4975,6 @@
       "victim": "Marcali",
       "country": "CO",
       "date": "2026-12-29T11:35",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Syntax",
-      "victim": "QuickFee",
-      "country": "AU",
-      "date": "2026-12-29T10:59",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #437",
-      "country": "US",
-      "date": "2026-12-29T10:55",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #436",
-      "country": "IN",
-      "date": "2026-12-29T08:24",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "Falcon",
-      "victim": "Chewy, Inc",
-      "country": "US",
-      "date": "2026-12-29T08:22",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #435",
-      "country": "FR",
-      "date": "2026-12-29T07:26",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #434",
-      "country": "CZ",
-      "date": "2026-12-29T07:25",
-      "source": "Ransomware.live API"
-    },
-    {
-      "group": "N0n",
-      "victim": "Company #433",
-      "country": "GR",
-      "date": "2026-12-29T07:25",
       "source": "Ransomware.live API"
     },
     {
